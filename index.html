@@ -1195,6 +1195,91 @@ html[data-fl="a"] .sidesearch input{background:var(--bg);border:1px solid var(--
 html[data-fl="a"] .sidefoot .segs{background:var(--mutedbg)}
 html[data-fl="a"] .sidefoot .segs button.on{background:var(--card);color:var(--fg);box-shadow:0 0 0 1px var(--border)}
 
+/* ============ 1.2: Home around this week, the Library, one log, dated rules, a page for the person ============ */
+html[data-big="1"] .main .wrap,html[data-big="1"] .sheet .pnl,html[data-big="1"] .askw .pnl{zoom:1.16}
+.stamp{display:inline-block;font-family:var(--mono);font-size:10px;letter-spacing:.03em;line-height:1.35;padding:2px 8px;border-radius:999px;margin-left:4px;
+  border:1px solid var(--okbd);background:var(--okbg);color:var(--ok);font-weight:500;font-style:normal;text-transform:none;white-space:normal;vertical-align:1px}
+.stamp.p,.stamp.old{border-color:var(--warnbd);background:var(--warnbg);color:var(--warn)}
+.clc+.stamp{margin:8px 0 0 2px}
+.homeg{align-items:start}
+.wrow{display:flex;align-items:center;gap:14px;width:100%;text-align:left;padding:13px 18px;border-bottom:1px solid var(--border)}
+.wrow:last-child{border-bottom:0}
+.wrow:hover{background:color-mix(in srgb,var(--mutedbg) 55%,transparent)}
+.wrow>svg{width:15px;height:15px;stroke:var(--mutedfg);stroke-width:1.8;fill:none;flex:none}
+.wday{flex:0 0 80px;font-family:var(--mono);font-size:11px;letter-spacing:.05em;text-transform:uppercase;color:var(--mutedfg);background:var(--mutedbg);border-radius:10px;padding:7px 4px;text-align:center}
+.wday.now{background:var(--grad);color:#fff}
+.wday.hot{background:var(--critbg);color:var(--crit)}
+.wmain{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.wmain b{font-weight:600;font-size:14.5px;line-height:1.3}
+.wmain span{font-size:13px;color:var(--mutedfg)}
+.qlinks{display:grid;grid-template-columns:repeat(auto-fill,minmax(172px,1fr));gap:10px}
+.ql{display:flex;align-items:center;gap:10px;padding:13px 14px;background:var(--card);border:1px solid var(--border);border-radius:16px;text-align:left;font-weight:600;font-size:14px;color:var(--fg)}
+.ql svg{width:18px;height:18px;stroke:var(--second);stroke-width:1.8;fill:none;flex:none}
+.ql:hover{border-color:var(--accent)}
+.phline{margin-top:16px;align-items:center}
+.bkcard{display:flex;gap:16px;align-items:center;flex-wrap:wrap;border:1.5px solid var(--accent)}
+.bkic{width:44px;height:44px;border-radius:15px;background:var(--grad);display:grid;place-items:center;flex:none}
+.bkic svg{width:20px;height:20px;stroke:#fff;stroke-width:1.8;fill:none}
+.bkm{flex:1 1 260px;display:flex;flex-direction:column;gap:4px}
+.bkm b{font-size:15.5px}
+.bkm span{font-size:13.5px;color:var(--mutedfg)}
+.bka{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.navmore span{font-style:italic;opacity:.85}
+details.reads>summary{display:flex;align-items:center;gap:12px;cursor:pointer;padding:6px 2px 12px;list-style:none;font-size:13.5px;color:var(--mutedfg)}
+details.reads>summary::-webkit-details-marker{display:none}
+details.reads>summary::after{content:"+";margin-left:auto;font-family:var(--mono);font-size:17px;color:var(--second)}
+details.reads[open]>summary::after{content:"\2212"}
+.incol{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:15px}
+.incol li{display:flex;gap:14px;align-items:flex-start}
+.incol li>i{flex:none;width:30px;height:30px;border-radius:50%;background:var(--grad);color:#fff;display:grid;place-items:center;font-style:normal;font-weight:700;font-size:14px}
+.incol li div{display:flex;flex-direction:column;gap:3px;min-width:0}
+.incol li b{font-size:15.5px;line-height:1.35}
+.incol li span{font-size:13.5px;color:var(--mutedfg)}
+.incol li .incall{font-size:15px;color:var(--fg);font-weight:600}
+a.tel{color:var(--second);font-weight:700;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+details.ros{margin-top:18px;border-top:1px solid var(--border);padding-top:12px}
+details.ros summary{cursor:pointer;font-weight:600;font-size:14px}
+details.ros .dl{margin-top:10px}
+.incs{margin-bottom:22px;max-width:880px}
+.logsegs{margin-bottom:14px}
+.modec{margin-bottom:18px;max-width:880px}
+.stmc{margin-bottom:22px;max-width:880px}
+.libtop{margin:16px 0 26px}
+.mypg{max-width:760px}
+.myhi{border:1.5px solid var(--accent)}
+.mybig{font-family:var(--disp);font-size:clamp(42px,9vw,68px);font-weight:600;line-height:1;font-style:italic;color:var(--second)}
+.myline{font-size:20px;line-height:1.5;margin-top:12px}
+.myh{font-family:var(--disp);font-size:31px;font-weight:600;margin:30px 0 12px}
+.mylist{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:14px;font-size:20px;line-height:1.4}
+.mylist li{padding-left:30px;position:relative}
+.mylist li::before{content:"";position:absolute;left:0;top:.42em;width:14px;height:14px;border-radius:50%;background:var(--grad)}
+.mylist.who b{display:block}
+.myweek{overflow:hidden}
+.myday{display:grid;grid-template-columns:170px minmax(0,1fr);gap:6px 14px;align-items:center;padding:12px 18px;border-bottom:1px solid var(--border)}
+.myday:last-child{border-bottom:0}
+.myday.now{background:color-mix(in srgb,var(--accent) 9%,transparent)}
+.myday label{font-size:19px;font-weight:600}
+.myday label i{font-family:var(--mono);font-size:10px;font-style:normal;letter-spacing:.1em;text-transform:uppercase;color:#fff;background:var(--second);border-radius:999px;padding:2px 8px;margin-left:6px;vertical-align:middle}
+.myday input{font-size:18px;padding:10px 12px;border:1px solid var(--border);border-radius:12px;background:var(--bg);color:var(--fg);width:100%;font-family:inherit}
+.mywith{grid-column:2;font-size:13.5px;color:var(--mutedfg)}
+@media (max-width:640px){
+  .myday{grid-template-columns:1fr}.mywith{grid-column:1}
+  .wday{flex-basis:68px;font-size:10.5px}.wrow{padding:12px 14px;gap:11px}
+  .bka{width:100%}.qlinks{grid-template-columns:repeat(2,minmax(0,1fr))}.ql{padding:12px 11px;font-size:13.5px}
+  .myline,.mylist{font-size:18px}
+}
+/* on a phone the next steps sit in one row to swipe, so This week is on the first screen or just under it */
+@media (max-width:640px){
+  .threeb,.threeb.n2,.threeb.n3{display:flex;overflow-x:auto;gap:12px;scroll-snap-type:x mandatory;padding:0 4px 10px;scrollbar-width:none}
+  .threeb::-webkit-scrollbar{display:none}
+  .threeb .cardb{flex:0 0 84%;scroll-snap-align:center}
+  .threeb.n1 .cardb{flex-basis:100%}
+  .threeb .cardb .t{font-size:23px}
+  .sechd{margin-top:40px}
+}
+.logacts{margin-bottom:14px}
+.incs .cardhd{flex-wrap:wrap;row-gap:8px}
+
 </style>
 <style id="pcss">
 .pwrap{padding:18px 12px}
@@ -1269,6 +1354,8 @@ html[data-fl="a"] .sidefoot .segs button.on{background:var(--card);color:var(--f
   .pp,.pp *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
   .pp tr,.pp .kvr,.pp .note,.pp .pf,.pp li{break-inside:avoid}
 }
+.pp .stamp{font-size:6.5pt;color:var(--pmut);font-style:italic;margin-left:3pt}
+.pp .stamp::before{content:"("}.pp .stamp::after{content:")"}
 
 </style>
 </head><body class="lb">
@@ -1293,7 +1380,7 @@ html[data-fl="a"] .sidefoot .segs button.on{background:var(--card);color:var(--f
     <div class="bwm" id="sbwm"><b>Support Broker<i>HQ</i></b><span>In the Driver’s Seat</span></div>
   </div></div>
   <div class="sidesearch">
-    <input id="gsearch" type="search" placeholder="Search the book…" autocomplete="off" aria-label="Search the book">
+    <input id="gsearch" type="search" placeholder="Search everything…" autocomplete="off" aria-label="Search everything">
   </div>
   <nav class="nav" id="nav" aria-label="The book"></nav>
   <div class="sidefoot">
@@ -1554,7 +1641,8 @@ var BOOK=[
    ["f",[["04.2.hard","What's hard for me","area"],["04.2.avoid","Things to avoid","area"],["04.2.upset","How I show I'm upset","area"],["04.2.settle","How to help me settle","area"],
      ["04.2.best","The best way to support me","area","",2]],2]]},
  {id:"04.3",t:"Routines & what I love",short:"Routines & loves",s:"The things that make a day a good one.",b:[
-   ["f",[["04.3.rout","My routines & what a good day looks like","area"],["04.3.love","People & things I love","area"],["04.3.hope","My hopes & dreams","area"]],1]]}
+   ["f",[["04.3.rout","My routines & what a good day looks like","area"],["04.3.love","People & things I love","area"],["04.3.hope","My hopes & dreams","area"]],1]]},
+ {id:"04.4",t:"My page",short:"My page",s:"For the person this is all about. My goals, my week and who helps me, in big plain words.",share:1,b:[["w","mypage"]]}
  ]},
 
 {n:"05",part:1,t:"My Circle & Team",nav:"My Circle & Team",ic:"team",sub:"Contacts · staff · credentials · who to call",
@@ -1581,7 +1669,10 @@ var BOOK=[
    ["note","Why this matters","If a DSP's credentials lapse, they cannot legally provide services until renewed. Tracking renewal windows 60–90 days in advance prevents service interruptions — and a scramble for backup coverage."]]},
  {id:"05.4",t:"Who to call — quick reference",short:"Who to call",s:"Your team at a glance. Fill in names and numbers so help is always one call away.",b:[
    ["w","whocall"],
-   ["p","You can switch FMCS providers (e.g. Fello, GT Independence, PPL) any time with 30 days' notice — your CCS makes the change in LTSSMaryland. Keep this page somewhere easy to find."]]}
+   ["p","You can switch FMCS providers (e.g. Fello, GT Independence, PPL) any time with 30 days' notice — your CCS makes the change in LTSSMaryland. Keep this page somewhere easy to find."]]},
+ {id:"05.5",t:"Waiting on",short:"Waiting on",s:"Every request you have sent and not heard back on, with the day to check back.",bring:1,b:[
+   ["w","waitsum"],["list","waiting"],
+   ["note","Follow up in writing","When a follow-up day passes, send a short email to the same person and note it here. A dated trail is what gets a stuck request moving."]]}
  ]}
 ];
 
@@ -1966,10 +2057,10 @@ var GOODS_KINDS=['Goods or services','Staff recruitment and advertising'], GOODS
    Everything a family types is kept on their own device (localStorage).
    Nothing is sent anywhere.
    ===================================================================== */
-var KEY='sbhq.family.v1', PRODUCT='In the Driver\u2019s Seat', MAKER='Support Broker HQ', BUILD='1.1';
+var KEY='sbhq.family.v1', PRODUCT='In the Driver\u2019s Seat', MAKER='Support Broker HQ', BUILD='1.2';
 var db=null, MEMONLY=false;
 
-function blank(){return {v:1,meta:{theme:'auto',look:{},brand:null,phase:0,phaseAt:{},made:Date.now(),backupAt:0,sample:false,setup:0,fl:'a',m2:0},f:{},c:{},l:{}};}
+function blank(){return {v:1,meta:{theme:'auto',look:{},brand:null,phase:0,phaseAt:{},made:Date.now(),backupAt:0,sample:false,setup:0,fl:'a',m2:0,m3:0,big:0,daily:false,allTrack:false,nag:0},f:{},c:{},l:{}};}
 function normalize(){
   var b=blank(),k;
   if(!db||typeof db!=='object')db=b;
@@ -1982,7 +2073,26 @@ function normalize(){
 }
 /* entries saved by an earlier version keep working: service names follow the DDA's own, and the one waiver gets its full name */
 function migrate(){
-  if(db.meta.m2)return;
+  if(!db.meta.m2)migrate2();
+  if(!db.meta.m3)migrate3();}
+/* 1.2: check-ins, the communication log, notes and months on a page become one log; the daily hours log stays on only for a family already using it */
+function migrate3(){
+  var L=db.l,t=todayISO(),cur=t.slice(0,7);
+  function old(k){var a=Array.isArray(L[k])?L[k]:[];delete L[k];return a;}
+  function put(id,date,kind,who,text,bring){L.log.push({id:id||uid(),date:okISO(date)?date:t,kind:kind,who:who||'',text:String(text),bring:!!bring});}
+  old('notes').forEach(function(n){if(n&&n.text)put(n.id,n.date,(n.kind==='New term'||n.kind==='Reminder')?n.kind:'Note','',n.text,false);});
+  old('comms').forEach(function(c){if(!c)return;var x=[c.topic,c.out].filter(Boolean).join(' \u2014 ');if(x||c.who)put(c.id,c.date,'Conversation',c.who,x||'No notes written',false);});
+  old('checkins').forEach(function(c){if(!c)return;
+    var x=[c.well?'Went well: '+c.well:'',c.hard?'Needs attention: '+c.hard:'',c.bring?'To bring up: '+c.bring:'',num(c.hours)?'Hours used: '+hrs(c.hours):''].filter(Boolean).join(' ');
+    if(x)put(c.id,c.week,'Weekly check-in','',x,!!c.bring&&String(c.week||'').slice(0,7)===cur);});
+  old('months').forEach(function(m){if(!m||!/^\d{4}-\d{2}$/.test(String(m.month||'')))return;
+    if(m.explain&&!db.f['08.3.read.'+m.month])db.f['08.3.read.'+m.month]=m.explain;
+    [1,2,3,4].forEach(function(i){if(m['w'+i])put('',m.month+'-'+pad(1+(i-1)*7),'Weekly check-in','','Week '+i+': '+m['w'+i],false);});
+    if(m.raise)put('',m.month+'-01','Note','',m.raise,m.month===cur);
+    if(m.dates)put('',m.month+'-01','Reminder','','Dates ahead: '+m.dates,false);});
+  db.meta.daily=L.hours.some(function(h){return h&&!h.whole;});
+  db.meta.m3=1;}
+function migrate2(){
   function nm(v){return SVC_OLD[v]||v;}
   db.l.services.forEach(function(s){s.name=nm(s.name);});db.l.hours.forEach(function(h){h.svc=nm(h.svc);});
   db.l.goals.forEach(function(g){g.svc=nm(g.svc);});db.l.staff.forEach(function(s){s.role=nm(s.role);});
@@ -2079,6 +2189,7 @@ function ico(k,cls){return '<svg viewBox="0 0 24 24"'+(cls?' class="'+cls+'"':''
 
 /* ---------- lists: every repeating record in the book ---------- */
 var SVC_NAMES=DDA_NAMES.join('|');
+var LOGKINDS=['Note','Weekly check-in','Conversation','New term','Reminder'];
 /* a field is [key, label, type, required, hint]; types: '', area, date, time, tel, email, num, check, month, datetime-local,
    sel:a|b, pick:a|b (a list with room to type your own), staff, svc, dda (every DDA service, or your own words) */
 var LISTS={
@@ -2118,7 +2229,7 @@ var LISTS={
     row:function(r){return {a:(r.whole?mName(mKey(r.date))+' total':fmtD(r.date))+(r.staff?' \u00b7 '+r.staff:''),
       b:[r.svc,(r.start&&r.end&&!r.whole)?t12(r.start)+' to '+t12(r.end):'',r.note].filter(Boolean).join(' \u00b7 '),
       r:hrs(r.hours)+' hrs',pill:r.ok?['ok','Approved']:['idle','Not approved yet']};},sort:'-date',
-    empty:['No hours logged yet','Log each shift, or one total a month from your FMCS statement.']},
+    empty:['No hours here yet','Add one total a month from your FMCS statement, or log each shift if you keep your own daily record.']},
   miles:{t:'Mileage log',one:'trip',add:'Log a trip',ic:'car',
     f:[['date','Date','date',1],['dest','Destination','',1],['goal','Purpose (the goal it serves)'],['miles','Miles','num'],
       ['who','Who was in the vehicle'],['t1','In the car: the participant was in the vehicle','check'],
@@ -2131,7 +2242,7 @@ var LISTS={
       ['what','What happened','area',1],['who','Who was involved','area'],['action','Action taken','area'],['rep','Reported to & by (date)','area']],
     row:function(r){return {a:(r.when?fmtD(String(r.when).slice(0,10)):'')+(r.type?' \u00b7 '+r.type:''),b:r.what||'',
       pill:r.rep?['ok','Reported']:['warn','Reporting not noted']};},sort:'-when',
-    empty:['No incident records','We hope it stays that way. If something happens, call your CCS, then write it down here the same day.']},
+    empty:['No incident records','We hope it stays that way. If something happens, follow the steps above, then write it down here the same day.']},
   appts:{t:'Appointments',one:'appointment',add:'Add an appointment',ic:'cal',
     f:[['date','Date','date',1],['time','Time','time'],['who','Who / where','',1],['why','Reason'],['notes','Notes / follow-up','area']],
     row:function(r){var n=daysTo(r.date);return {a:fmtD(r.date)+(r.time?', '+t12(r.time):'')+' \u00b7 '+(r.who||''),b:[r.why,r.notes].filter(Boolean).join(' \u00b7 '),
@@ -2141,11 +2252,6 @@ var LISTS={
     f:[['name','Medication','',1],['dose','Dose'],['when','When'],['doc','Prescriber'],['notes','Notes','area']],
     row:function(r){return {a:r.name,b:[r.dose,r.when,r.doc].filter(Boolean).join(' \u00b7 ')};},sort:'name',
     empty:['No medications listed','Keep this current and bring it to every medical visit.']},
-  checkins:{t:'Weekly check-ins',one:'check-in',add:'This week\u2019s check-in',ic:'chk',
-    f:[['week','Week of','date',1],['hours','Hours used this week','num',0,'Filled in from the hours log when there is one.'],['well','What went well','area'],
-      ['hard','What was hard / needs attention','area'],['bring','To bring up with my team','area']],
-    row:function(r){return {a:'Week of '+fmtD(r.week),b:[r.well,r.hard].filter(Boolean).join(' \u00b7 '),r:num(r.hours)?hrs(r.hours)+' hrs':''};},sort:'-week',
-    empty:['No check-ins yet','Five minutes on Sunday. How the week went, and what to bring up.']},
   preps:{t:'Meeting prep',one:'meeting prep',add:'Prep for a meeting',ic:'sess',
     f:[['date','Meeting date','date',1],['time','Time','time'],['well','Since last meeting, what went well?','area'],
       ['not','Since last meeting, what didn\u2019t go well?','area'],['q','Questions & decisions I need help thinking through','area'],
@@ -2158,18 +2264,22 @@ var LISTS={
     row:function(r){var n=daysTo(r.due);return {a:r.text,b:[r.owner,r.due?'due '+fmtD(r.due):''].filter(Boolean).join(' \u00b7 '),
       pill:r.done?['ok','Done']:(n!==null&&n<0?['crit','Late']:['idle','Open'])};},
     empty:['No action items yet','What happens before the next meeting, and who is responsible.']},
-  comms:{t:'Communication log',one:'conversation',add:'Log a conversation',ic:'inbox',
-    f:[['date','Date','date',1],['who','With whom','',1],['topic','Topic'],['out','Decision / outcome','area']],
-    row:function(r){return {a:fmtD(r.date)+' \u00b7 '+(r.who||''),b:[r.topic,r.out].filter(Boolean).join(' \u00b7 ')};},sort:'-date',
-    empty:['Nothing logged yet','Note the calls and emails that decided something.']},
   econtacts:{t:'Emergency contacts',one:'emergency contact',add:'Add an emergency contact',ic:'bell',
     f:[['name','Name','',1],['role','Relationship / role'],['phone','Phone','tel']],
     row:function(r){return {a:r.name,b:[r.role,r.phone].filter(Boolean).join(' \u00b7 ')};},
     empty:['No emergency contacts yet','The people to call, in the order to call them.']},
-  notes:{t:'Notes',one:'note',add:'Add a note',ic:'edit',
-    f:[['kind','Kind','sel:Note|New term|Reminder'],['text','Note','area',1]],
-    row:function(r){return {a:r.text,b:[r.kind&&r.kind!=='Note'?r.kind:'',fmtD(r.date)].filter(Boolean).join(' \u00b7 ')};},sort:'-date',
-    empty:['No notes yet','New terms, questions, reminders. Room for anything.']},
+  log:{t:'My log',one:'entry',add:'Add to my log',ic:'edit',
+    f:[['date','Date','date',1],['kind','Kind','sel:'+LOGKINDS.join('|')],['who','With whom','',0,'For a call or a meeting.'],
+      ['text','What happened, or what was said','area',1,'A check-in can be three short lines: what went well, what was hard, what to bring up.'],
+      ['bring','Bring this up at my next meeting','check']],
+    row:function(r){return {a:r.text,b:[r.kind&&r.kind!=='Note'?r.kind:'',r.who,fmtD(r.date)].filter(Boolean).join(' \u00b7 '),pill:r.bring?['info','To bring up']:null};},sort:'-date',
+    empty:['Nothing in your log yet','Weekly check-ins, the calls that decided something, new words, reminders. One place for all of it.']},
+  waiting:{t:'Waiting on',one:'request',add:'Add a request',ic:'inbox',
+    f:[['what','What I asked for','',1,'A budget change, a signed form, a call back.'],['to','Sent to','sel:CCS|Support Broker|FMCS|DDA Regional Office|Someone else'],['who','Their name'],
+      ['sent','Date sent','date',1],['follow','Check back on','date',0,'Set for one week later. Change it if they gave you a date.'],['done','I have my answer','check'],['note','Notes','area']],
+    row:function(r){var n=daysTo(r.follow),w=r.who||r.to;return {a:r.what,b:[w?'Sent to '+w:'',r.sent?fmtD(r.sent):''].filter(Boolean).join(' \u00b7 '),
+      pill:r.done?['ok','Answered']:(n!==null&&n<0?['crit','Check back now']:n!==null&&n<=2?['warn','Check back '+inWords(n)]:['idle',r.follow?'Check back '+fmtDs(r.follow):'Waiting'])};},sort:'follow',
+    empty:['Nothing you are waiting on','When you send a request to your CCS, your FMCS or the DDA, add it here with the day to check back.']},
   questions:{t:'My questions',one:'question',add:'Add a question',ic:'send',
     f:[['text','Question','area',1],['to','For','sel:Support Broker|CCS|FMCS|Anyone'],['done','Answered','check']],
     row:function(r){return {a:r.text,b:'For '+(r.to||'my team'),pill:r.done?['ok','Answered']:['info','Open']};},
@@ -2188,14 +2298,7 @@ var LISTS={
       ['amount','Amount','num'],['status','Where it stands','sel:Planned|Requested|Approved|Bought|Reimbursed'],['note','Note','area']],
     row:function(r){var done=goodsCounts(r);return {a:r.item,b:[fmtD(r.date),r.kind===GOODS_KINDS[1]?'Recruitment':'',r.goal].filter(Boolean).join(' \u00b7 '),r:money(r.amount),
       pill:[done?'ok':'idle',r.status||'Planned']};},sort:'-date',
-    empty:['Nothing logged yet','Add what you plan to buy or have bought from Goods and Services, with the plan goal each one serves.']},
-  months:{t:'Months on a page',one:'month',add:'Start this month\u2019s page',ic:'cal',
-    f:[['month','Month','month',1],['explain','The budget read: what explains the difference','area'],
-      ['w1','Week 1: coverage, gaps, what happened','area'],['w2','Week 2: coverage, gaps, what happened','area'],
-      ['w3','Week 3: coverage, gaps, what happened','area'],['w4','Week 4: coverage, gaps, what happened','area'],
-      ['raise','To raise at the Support Broker meeting','area'],['dates','Dates ahead this month','area']],
-    row:function(r){return {a:mName(r.month),b:r.raise||r.explain||''};},sort:'-month',
-    empty:['No month started yet','Three reads, twenty minutes, once a month.']}
+    empty:['Nothing logged yet','Add what you plan to buy or have bought from Goods and Services, with the plan goal each one serves.']}
 };
 
 /* ---------- the plan year and the budget ---------- */
@@ -2215,15 +2318,19 @@ function svcAnnual(s){return num(s.flat)?num(s.flat):num(s.hrs)*num(s.rate)*12;}
 function budgetTotal(){var t=num(db.f['08.4.total']);if(t)return t;
   return db.l.services.reduce(function(x,s){return x+svcAnnual(s);},0);}
 function svcBy(name){var a=db.l.services;for(var i=0;i<a.length;i++)if(a[i].name===name)return a[i];return null;}
-function hoursIn(from,to,svc,staff){return r2(db.l.hours.reduce(function(x,h){
+/* a month's total copied from the FMCS statement wins over shifts logged by hand for the same month and service */
+function wholeKeys(){var w={};db.l.hours.forEach(function(h){if(h.whole&&okISO(h.date))w[h.date.slice(0,7)+'|'+(h.svc||'')]=1;});return w;}
+function hoursIn(from,to,svc,staff){var w=staff?{}:wholeKeys();return r2(db.l.hours.reduce(function(x,h){
   if(!okISO(h.date)||h.date<from||h.date>to)return x;
-  if(svc&&h.svc!==svc)return x;if(staff&&h.staff!==staff)return x;return x+num(h.hours);},0));}
+  if(svc&&h.svc!==svc)return x;if(staff&&h.staff!==staff)return x;
+  if(!h.whole&&w[h.date.slice(0,7)+'|'+(h.svc||'')])return x;return x+num(h.hours);},0));}
 /* spending to date in the plan year: the family's own FMCS numbers when entered, else hours times rate */
 function spentSoFar(){
   var p=planYear();if(!p)return {v:0,est:false,any:false};
   var ms=monthsIn(p),rows=db.l.spend.filter(function(r){return ms.indexOf(r.month)>-1&&String(r.spent||'')!=='';});
   if(rows.length)return {v:rows.reduce(function(x,r){return x+num(r.spent);},0),est:false,any:true};
-  var v=0,any=false;db.l.hours.forEach(function(h){if(!okISO(h.date)||h.date<p.start||h.date>p.end)return;
+  var v=0,any=false,w=wholeKeys();db.l.hours.forEach(function(h){if(!okISO(h.date)||h.date<p.start||h.date>p.end)return;
+    if(!h.whole&&w[h.date.slice(0,7)+'|'+(h.svc||'')])return;
     var s=svcBy(h.svc);if(s&&num(s.rate)){v+=num(h.hours)*num(s.rate);any=true;}});
   return {v:v,est:true,any:any};}
 function monthAuth(){return db.l.services.reduce(function(x,s){return x+num(s.hrs);},0);}
@@ -2243,7 +2350,26 @@ function payDates(from,to){
     for(var n=0;n<800;n++){var d=step>0?addDays(a,step*n):addMonths(a,n);if(d>to)break;if(d>=from)out.push({d:d,k:x[1]});}});
   return out.sort(function(p,q){return p.d<q.d?-1:p.d>q.d?1:0;});}
 function nextCutoff(){var t=todayISO(),a=payDates(t,addDays(t,62)).filter(function(p){return p.k==='cut';});return a.length?a[0].d:'';}
-function notApproved(){return db.l.hours.filter(function(h){return !h.ok&&!h.whole;}).length;}
+function notApproved(){return db.meta.daily?db.l.hours.filter(function(h){return !h.ok&&!h.whole;}).length:0;}
+
+/* ---------- the monthly FMCS statement: the one money check that replaces a daily log ---------- */
+function prevMonth(){return addMonths(todayISO().slice(0,8)+'01',-1).slice(0,7);}
+function stmtFor(m){return db.l.spend.filter(function(r){return r.month===m&&String(r.spent||'')!=='';})[0]||null;}
+function stmtDue(){var p=planYear(),m=prevMonth();if(!db.l.services.length)return '';if(p&&(m<p.start.slice(0,7)||m>p.end.slice(0,7)))return '';return stmtFor(m)?'':m;}
+function monthHours(m,svc){var e=db.l.hours.filter(function(h){return h.whole&&h.date===m+'-01'&&h.svc===svc;})[0];return e?e.hours:'';}
+function budgetVerdict(){var p=planYear(),tot=budgetTotal(),sp=spentSoFar(),el=elapsed();
+  if(!tot)return {k:'idle',t:'No budget yet',w:'Add your services with their hours and rates.',go:'08.4'};
+  if(!p||el===null)return {k:'idle',t:'Add your plan dates',w:'The Annual Plan Date starts the count.',go:'07.2'};
+  if(!sp.any)return {k:'idle',t:'Nothing entered yet',w:'Enter a monthly FMCS statement to see how the year is going.',go:'08.3'};
+  var used=sp.v/tot,nums=Math.round(used*100)+'% used with '+Math.round(el*100)+'% of the plan year gone';
+  if(used>1)return {k:'crit',t:'Over budget',w:money(sp.v)+' of '+money(tot)+'. Call your Support Broker.',go:'08.4',used:used,el:el,est:sp.est};
+  if(used>el+0.1)return {k:'warn',t:'Running ahead',w:nums+'. Raise it before it becomes a problem.',go:'08.4',used:used,el:el,est:sp.est};
+  if(el>0.25&&used<el-0.2)return {k:'warn',t:'Hours going unused',w:nums+'. Ask about cost savings.',go:'08.2',used:used,el:el,est:sp.est};
+  return {k:'ok',t:'On pace',w:nums+'.',go:'08.4',used:used,el:el,est:sp.est};}
+
+/* ---------- rules and limits carry the day they were last checked ---------- */
+var RULES={checked:'2026-12-18',next:'2027-07-01'};
+function rulesStale(){return todayISO()>=RULES.next;}
 
 /* ---------- credentials ---------- */
 var CREDS=[['cpr','CPR / First Aid'],['lic','Driver\u2019s license'],['ins','Car insurance']];
@@ -2277,10 +2403,11 @@ function upcoming(from,to){
   checkpoints().forEach(function(c){add(c.d,c.k==='apd'?'Annual Plan Date':'Plan renewal: '+c.k+' days out',c.k==='apd'?'Your plan renews':c.t.split('\u2014 ')[1]||'','13.2','plan');});
   db.l.staff.forEach(function(s){CREDS.forEach(function(c){add(s[c[0]],s.name+': '+c[1]+' expires','Renew before this date','05.3','cred');});});
   db.l.appts.forEach(function(a){add(a.date,a.who||'Appointment',(a.time?t12(a.time):''),'12.3','appt');});
-  db.l.preps.forEach(function(p){add(p.date,'Support Broker meeting',(p.time?t12(p.time):''),'12.6','meet');});
+  db.l.preps.forEach(function(p){add(p.date,'Support Broker meeting',(p.time?t12(p.time):''),'12.7','meet');});
   db.l.dates.forEach(function(x){add(x.date,x.label||'Date','', '00.4','date');});
   db.l.actions.forEach(function(x){if(!x.done)add(x.due,x.text,'Action item due'+(x.owner?' \u00b7 '+x.owner:''),'12.7','act');});
   add(db.f['13.1.meet'],'Annual plan review meeting','','13.1','plan');
+  db.l.waiting.forEach(function(x){if(!x.done)add(x.follow,'Check back: '+x.what,(x.who||x.to)?'With '+(x.who||x.to):'','05.5','wait');});
   var t0=todayISO(),payTo=to<addDays(t0,120)?to:addDays(t0,120);
   payDates(from,payTo).forEach(function(p){add(p.d,p.k==='cut'?'Payroll cutoff: approve time':'Pay day',p.k==='cut'?'Only you approve your staff\u2019s time':'','10.1','pay');});
   return out.sort(function(a,b){return a.d<b.d?-1:a.d>b.d?1:0;});}
@@ -2299,6 +2426,7 @@ function attention(){
     else if(used>el+0.1)al.push({t:'warn',k:'Spending is running ahead of the year',w:Math.round(used*100)+'% used with '+Math.round(el*100)+'% of the plan year gone',go:'08.4'});
     else if(el>0.25&&used<el-0.2)al.push({t:'warn',k:'Hours are going unused',w:Math.round(used*100)+'% used with '+Math.round(el*100)+'% of the plan year gone. Ask about cost savings.',go:'08.2'});}
   db.l.actions.forEach(function(x){if(!x.done&&okISO(x.due)&&daysTo(x.due)<0)al.push({t:'warn',k:'Late: '+x.text,w:'Was due '+fmtD(x.due),go:'12.7'});});
+  db.l.waiting.forEach(function(x){if(!x.done&&okISO(x.follow)&&daysTo(x.follow)<0)al.push({t:'warn',k:'Check back: '+x.what,w:'You planned to check back on '+fmtD(x.follow)+((x.who||x.to)?' with '+(x.who||x.to):'')+'.',go:'05.5'});});
   db.l.miles.forEach(function(m){if(!(m.t1&&m.t2&&m.t3)&&daysTo(m.date)>-45)al.push({t:'warn',k:'A trip does not pass the mileage test',w:fmtD(m.date)+' \u00b7 '+(m.dest||''),go:'11.1'});});
   GOODS_KINDS.forEach(function(k){var u=goodsUsed(k),lim=GOODS_LIM[k];
     if(u>lim)al.push({t:'crit',k:k+' is over the yearly limit',w:money(u)+' of '+money(lim)+' this plan year',go:'08.7'});});
@@ -2435,30 +2563,42 @@ function applyLook(){
 var route='home', ACT={}, SH=null, LV={}, PG={}, TABS_BY={}, SEQ=[];
 BOOK.forEach(function(t){TABS_BY[t.n]=t;SEQ.push('t'+t.n);
   t.secs.forEach(function(s){s.tab=t;PG[s.id]=s;SEQ.push(s.id);});});
-var EXTRA=['home','summary','setup','find','start'];
+var EXTRA=['home','summary','setup','find','start','lib'];
 /* ---------- how the book is laid out on screen: by phase, as Do, Know, Track, with no page numbers ----------
    The planner's own pages and numbers are kept underneath, so printouts still match the paper book. */
 var KIND={},KINDS=[['do','Do','What to do in this part','chk'],['know','Know','What to know','book'],['track','Track','The logs you keep','task']];
 '01.2 02.3 02.5 02.6 04.1 04.2 04.3 05.1 05.2 06.1 07.2 08.4 09.3 09.5 09.7 10.1 12.1 12.5 12.7 13.1 14.1 15.1 15.2 15.3 15.4'.split(' ').forEach(function(k){KIND[k]='do';});
 '00.4 05.3 08.3 08.5 08.7 10.2 11.1 11.4 12.2 12.3 12.4 12.10 13.2 16.1'.split(' ').forEach(function(k){KIND[k]='track';});
+KIND['04.4']='do';KIND['05.5']='track';KIND['12.5']='track';
 function kindOf(id){return KIND[id]||'know';}
 /* pages folded into another page, or replaced by first-time setup, and where each now lives */
-var HIDE={'00.1':'start','00.2':'start','00.3':'home','03.2':'03.1','12.9':'12.8','12.6':'12.7','08.6':'08.3'};
-var ABSORB={'03.1':['03.2'],'12.8':['12.9'],'12.7':['12.6'],'08.3':['08.6']};
+var HIDE={'00.1':'start','00.2':'start','00.3':'home','03.2':'03.1','12.9':'12.8','12.6':'12.7','08.6':'08.3','12.10':'12.5','16.1':'12.5'};
+var ABSORB={'03.1':['03.2'],'12.8':['12.9'],'12.7':['12.6'],'08.3':['08.6'],'12.5':['12.10','16.1']};
+/* the planner's four small logs are one log on screen; a printed planner page still shows its own kind */
+var OLDLOG={checkins:'Weekly check-in',comms:'Conversation',notes:''};
 var SCR={
   '01.2':{t:PG['01.2'].t,short:PG['01.2'].short,s:PG['01.2'].s,b:[['cl','01.2',['Tell this companion who it is for, in [first-time setup]{00.1}'].concat(PG['01.2'].b[0][2].slice(1))]].concat(PG['01.2'].b.slice(1))},
   '03.1':{t:'Words to know',short:'Words to know',s:PG['03.1'].s,b:[['w','glossfind'],['w','glossall'],
     ['p','Terminology varies between teams and changes over time. When a new term shows up on paperwork, add it to your [Notes]{16.1} and ask your CCS or Support Broker to define it.'],['w','myterms']]},
   '03.3':{t:PG['03.3'].t,short:PG['03.3'].short,s:'Every service the DDA waiver offers, in plain words, with a mark on the ones you can self-direct. Your plan determines which apply.',b:PG['03.3'].b.filter(function(b){return b[0]!=='table';})},
   '08.3':{t:'The monthly budget check',short:'Monthly budget check',s:'Twenty minutes each month reading the latest FMCS statement next to your plan.',
-    b:PG['08.3'].b.concat([['h','Money & spending, month by month']],PG['08.6'].b)},
+    b:[['w','fmscheck']].concat(PG['08.3'].b,[['h','Money & spending, month by month']],PG['08.6'].b)},
+  '10.2':{t:'Hours & timesheets',short:'Hours & timesheets',s:'Time is entered and approved in your FMCS system. This page is for the checks that system does not do for you.',b:[['w','hoursmode']]},
+  '11.4':{t:'Incident records',short:'Incident records',s:'What to do first, then a place to write it down.',b:[['w','increport'],['list','incidents']]},
+  '12.1':{t:'This month',short:'This month',s:'The month on a page: the budget read, credentials, the weeks, and what to raise.',b:[['w','month']]},
+  '12.5':{t:'My log',short:'My log',s:'One place for weekly check-ins, the calls that decided something, new words and reminders.',b:[['w','mylog']]},
   '12.7':{t:'My monthly meeting',short:'Monthly meeting',s:PG['12.7'].s,b:[['w','questions'],['list','preps'],['h','The rhythm of the meeting'],PG['12.7'].b[0],PG['12.7'].b[1],PG['12.7'].b[2]]},
   '12.8':{t:'Question bank',short:'Question bank',s:PG['12.8'].s,b:PG['12.8'].b.concat(PG['12.9'].b)}
 };
 function scrOf(id){return HIDE[id]||id;}
 function scrTitle(id){if(id==='start')return 'First-time setup';if(id==='home')return 'Home';var S=SCR[id]||PG[id];return S?(S.short||S.t):id;}
 function tabPages(t){var out=[];KINDS.forEach(function(k){t.secs.forEach(function(x){if(!HIDE[x.id]&&kindOf(x.id)===k[0])out.push(x);});});return out;}
-SEQ=[];BOOK.forEach(function(t){if(t.n==='00')return;SEQ.push('t'+t.n);tabPages(t).forEach(function(x){SEQ.push(x.id);});});
+function workPages(t){return tabPages(t).filter(function(x){return kindOf(x.id)!=='know';});}
+function readPages(t){return tabPages(t).filter(function(x){return kindOf(x.id)==='know';});}
+/* the path a family walks is the pages they do and keep; the reading lives in the Library, with its own order */
+var MAINTABS=['04','05','06','07','08','09','10','11','12','13','14','15'],STARTERS=['01.2','02.3','02.5','02.6'],LIBSEQ=[];
+SEQ=STARTERS.slice();MAINTABS.forEach(function(n){SEQ.push('t'+n);workPages(TABS_BY[n]).forEach(function(x){SEQ.push(x.id);});});
+BOOK.forEach(function(t){if(t.n==='00')return;readPages(t).forEach(function(x){LIBSEQ.push(x.id);});});
 function okRoute(r){return EXTRA.indexOf(r)>-1||!!PG[r]||(r.charAt(0)==='t'&&!!TABS_BY[r.slice(1)]);}
 function hashOf(r){return PG[r]?'p'+r.replace('.','-'):r;}
 function routeOf(h){h=String(h||'').replace(/^#/,'');
@@ -2563,16 +2703,16 @@ ACT.tick=function(el){var k=el.getAttribute('data-x');db.c[k]=!db.c[k];if(!db.c[
 
 function blk(b,pg){
   var k=b[0];
-  if(k==='p')return '<p class="bp">'+tx(PRINTING?b[1]:scrWord(b[1]))+'</p>';
+  if(k==='p')return '<p class="bp">'+tx(PRINTING?b[1]:scrWord(b[1]))+stampFor(b[1])+'</p>';
   if(k==='h')return '<h3 class="bh">'+esc(b[1])+'</h3>';
-  if(k==='note')return '<div class="note bn'+(b[3]?' '+b[3]:'')+'"><b>'+esc(b[1])+'</b><span>'+tx(PRINTING?b[2]:scrWord(b[2]))+'</span></div>';
+  if(k==='note')return '<div class="note bn'+(b[3]?' '+b[3]:'')+'"><b>'+esc(b[1])+'</b><span>'+tx(PRINTING?b[2]:scrWord(b[2]))+stampFor(b[2])+'</span></div>';
   if(k==='steps')return '<ol class="bsteps">'+b[1].map(function(s,i){
-    return '<li><i>'+(i+1)+'</i><div><b>'+tx(s[0])+'</b>'+(s[1]?' <span>'+tx(s[1])+'</span>':'')+'</div></li>';}).join('')+'</ol>';
-  if(k==='ticks')return '<ul class="bticks">'+b[1].map(function(s){return '<li>'+tx(s)+'</li>';}).join('')+'</ul>';
+    return '<li><i>'+(i+1)+'</i><div><b>'+tx(s[0])+'</b>'+(s[1]?' <span>'+tx(s[1])+'</span>':'')+stampFor(s[0]+' '+(s[1]||''))+'</div></li>';}).join('')+'</ol>';
+  if(k==='ticks')return '<ul class="bticks">'+b[1].map(function(s){return '<li>'+tx(s)+stampFor(s)+'</li>';}).join('')+'</ul>';
   if(k==='xs')return '<ul class="bticks no">'+b[1].map(function(s){return '<li>'+tx(s)+'</li>';}).join('')+'</ul>';
-  if(k==='ul')return '<ul class="bul">'+b[1].map(function(s){return '<li>'+tx(s)+'</li>';}).join('')+'</ul>';
+  if(k==='ul')return '<ul class="bul">'+b[1].map(function(s){return '<li>'+tx(s)+stampFor(s)+'</li>';}).join('')+'</ul>';
   if(k==='kv')return '<dl class="bkv'+(b[2]?' '+b[2]:'')+'">'+b[1].map(function(r){
-    return '<div class="kvr"><dt>'+esc(r[0])+'</dt><dd>'+tx(r[1])+'</dd></div>';}).join('')+'</dl>';
+    return '<div class="kvr"><dt>'+esc(r[0])+'</dt><dd>'+tx(r[1])+stampFor(r[1])+'</dd></div>';}).join('')+'</dl>';
   if(k==='two'){var o=b[1],cl=o.plain?'bul':'bticks';
     return '<div class="grid g2 btwo"><div class="card pad"><div class="mono-eb">'+esc(o.l)+'</div><ul class="'+cl+'">'+
       o.li.map(function(s){return '<li>'+tx(s)+'</li>';}).join('')+'</ul></div><div class="card pad"><div class="mono-eb">'+esc(o.r)+'</div><ul class="'+cl+(o.plain?'':' no')+'">'+
@@ -2585,8 +2725,8 @@ function blk(b,pg){
   if(k==='qb')return '<div class="card"><div class="cardhd"><h3>'+esc(b[1])+'</h3></div><div class="cardbd qbl">'+
     b[2].map(function(q){return qRow(q,b[3]);}).join('')+'</div></div>';
   if(k==='f')return fieldsCard(b[1],b[2]);
-  if(k==='cl')return ticks(b[1],b[2],b[3]);
-  if(k==='list')return listCard(b[1],b[2]||{});
+  if(k==='cl')return ticks(b[1],b[2],b[3])+b[2].map(stampFor).filter(Boolean).slice(0,1).join('');
+  if(k==='list')return LISTS[b[1]]?listCard(b[1],b[2]||{}):(b[1] in OLDLOG?W.mylog({kind:OLDLOG[b[1]]}):'');
   if(k==='w')return (W[b[1]]?W[b[1]](b[2]||{},pg):'');
   return '';}
 function hasQ(t){return db.l.questions.some(function(q){return q.text===t&&!q.done;});}
@@ -2607,7 +2747,7 @@ function sorted(key){var L=LISTS[key],a=db.l[key].slice(),s=L.sort;if(!s)return 
   return a.sort(function(x,y){var p=String(x[f]||'').toLowerCase(),q=String(y[f]||'').toLowerCase();
     return (p<q?-1:p>q?1:0)*(desc?-1:1);});}
 function listRows(key,rows){
-  var L=LISTS[key],tk=(key==='actions'||key==='questions')?'done':'';
+  var L=LISTS[key],tk=(key==='actions'||key==='questions'||key==='waiting')?'done':'';
   return rows.map(function(r){var o=L.row(r);
     return '<div class="lrow'+(tk&&r[tk]?' dim':'')+'">'+(tk?'<button type="button" class="tickr'+(r[tk]?' on':'')+'" data-a="ltick" data-x="'+key+'" data-y="'+r.id+'" aria-pressed="'+!!r[tk]+'" aria-label="Mark done"><span class="tick"></span></button>':'')+
       '<button type="button" class="lbtn" data-a="edit" data-x="'+key+'" data-y="'+r.id+'"><span class="lmain"><b>'+esc(o.a||'Untitled')+'</b>'+(o.b?'<span>'+esc(o.b)+'</span>':'')+'</span>'+
@@ -2653,13 +2793,13 @@ function recField(f,r){
     (hint?'<div class="hint">'+esc(hint)+'</div>':'')+'</div>';}
 function recDefaults(key){var t=todayISO(),r={};
   LISTS[key].f.forEach(function(f){if(f[0]==='date'&&f[2]==='date')r.date=t;});
-  if(key==='checkins'){r.week=weekStart(t);var wh=hoursIn(r.week,addDays(r.week,6));if(wh)r.hours=String(wh);}
   if(key==='goods'){r.kind=GOODS_KINDS[0];r.status='Planned';}
-  if(key==='spend'||key==='months')r.month=t.slice(0,7);
+  if(key==='spend')r.month=t.slice(0,7);
+  if(key==='waiting'){r.sent=t;r.follow=addDays(t,7);r.to='CCS';}
   if(key==='incidents')r.when=t+'T'+pad(new Date().getHours())+':'+pad(new Date().getMinutes());
   if(key==='candidates'||key==='dates'||key==='preps')r.date='';
   if(key==='questions')r.to='Support Broker';
-  if(key==='notes')r.kind='Note';
+  if(key==='log')r.kind='Note';
   return r;}
 function recForm(key,id,preset){
   var L=LISTS[key],r=id?byId(db.l[key],id):null,isNew=!r,k;
@@ -2683,9 +2823,10 @@ ACT.saverec=function(el){
     if(!o.hours&&o.start&&o.end){var a=o.start.split(':'),b=o.end.split(':'),m=(+b[0]*60+ +b[1])-(+a[0]*60+ +a[1]);if(m<=0)m+=1440;o.hours=String(r2(m/60));}
     if(!num(o.hours))return bad('Enter the hours, or a start and an end time.');
     if(o.whole&&okISO(o.date))o.date=o.date.slice(0,8)+'01';}
-  if((key==='spend'||key==='months')&&!/^\d{4}-(0[1-9]|1[0-2])$/.test(o.month))return bad('Write the month as year and month, like 2027-01.');
-  if((key==='spend'||key==='months')&&db.l[key].some(function(x){return x.month===o.month&&x.id!==id;}))return bad(mName(o.month)+' is already here. Open that month to change it.');
-  if(key==='notes'||key==='questions')o.date=(r&&r.date)||todayISO();
+  if(key==='spend'&&!/^\d{4}-(0[1-9]|1[0-2])$/.test(o.month))return bad('Write the month as year and month, like 2027-01.');
+  if(key==='spend'&&db.l[key].some(function(x){return x.month===o.month&&x.id!==id;}))return bad(mName(o.month)+' is already here. Open that month to change it.');
+  if(key==='questions')o.date=(r&&r.date)||todayISO();
+  if(key==='waiting'&&!o.follow&&okISO(o.sent))o.follow=addDays(o.sent,7);
   if(r){for(var k in o)r[k]=o[k];}else{o.id=uid();db.l[key].push(o);}
   save();closeSheet();repaint();toast('Saved');
   if(key==='hours'&&o.staff&&isRel(o.staff)){var w=weekTotals().filter(function(x){return x.staff===o.staff&&x.week===weekStart(o.date);})[0];
@@ -2695,11 +2836,13 @@ ACT.del=function(el){var key=el.getAttribute('data-x'),id=el.getAttribute('data-
     db.l[key]=db.l[key].filter(function(r){return r.id!==id;});save();closeSheet();repaint();toast('Removed');}});};
 
 /* ---------- quick add ---------- */
-var QA=[['Log hours','clock','hours'],['Log a trip','car','miles'],['Add an appointment','cal','appts'],['This week\u2019s check-in','chk','checkins'],
-  ['Add a question','send','questions'],['Add a note','edit','notes'],['Log a conversation','inbox','comms']];
+function qaItems(){var a=[['Add to my log','edit','log'],['Something I am waiting on','inbox','waiting'],['Add a question','send','questions'],['Add an appointment','cal','appts']];
+  if(trkOn('11.1'))a.push(['Log a trip','car','miles']);
+  if(db.meta.daily)a.push(['Log hours','clock','hours']);
+  return a;}
 function qaToggle(force){var w=$('qa');if(!w)return;
   var on=force===undefined?!w.classList.contains('open'):!!force;
-  if(on)$('qam').innerHTML=QA.map(function(q){return '<button type="button" role="menuitem" data-a="qapick" data-x="'+q[2]+'">'+ico(q[1])+'<span>'+esc(q[0])+'</span></button>';}).join('');
+  if(on)$('qam').innerHTML=qaItems().map(function(q){return '<button type="button" role="menuitem" data-a="qapick" data-x="'+q[2]+'">'+ico(q[1])+'<span>'+esc(q[0])+'</span></button>';}).join('');
   w.classList.toggle('open',on);$('qab').setAttribute('aria-expanded',on?'true':'false');}
 ACT.qa=function(){qaToggle();};
 ACT.qapick=function(el){qaToggle(false);recForm(el.getAttribute('data-x'),'',null);};
@@ -2728,32 +2871,35 @@ document.addEventListener('keydown',function(e){
    widgets the book's pages call for (year, budget, credentials, and so on).
    ===================================================================== */
 var W={}, DESK={shown:false,word:null}, FQ='';
-var NAV=[{g:'',items:[['home','Home','home'],['start','First-time setup','star'],['00.4','Year at a glance','cal'],['summary','Monthly summary','send']]},
-  {g:'Get oriented',tabs:['01','02','03','04','05']},
-  {g:'The journey: seven phases',tabs:['06','07','08','09','10','11','12']},
-  {g:'Keep on hand',tabs:['13','14','15','16']},
-  {g:'This companion',items:[['setup','Settings','set']]}];
+var NAVTABS=[{g:'The journey: seven phases',tabs:['06','07','08','09','10','11','12']},{g:'My person, my team, my year',tabs:['04','05','13','14','15']}];
 function curTab(){return PG[route]?PG[route].tab.n:(route.charAt(0)==='t'&&TABS_BY[route.slice(1)]?route.slice(1):'');}
 function journeyGo(){var p=db.meta.phase;return p?'t'+PHASES[p].tab:'02.3';}
-function dockOn(k){var t=curTab();
+function isRead(r){return !!PG[r]&&kindOf(r)==='know';}
+function dockOn(k){var t=curTab(),rd=isRead(route);
   if(k==='home')return route==='home';
-  if(k==='budget')return t==='08';if(k==='team')return t==='05';if(k==='month')return t==='12';
-  if(k==='journey')return ['06','07','09','10','11'].indexOf(t)>-1||route==='02.3';
+  if(k==='lib')return route==='lib'||rd||(!PG[route]&&['01','02','03','16'].indexOf(t)>-1);
+  if(rd)return false;
+  if(k==='budget')return t==='08';if(k==='team')return t==='05';
+  if(k==='journey')return ['06','07','09','10','11','12'].indexOf(t)>-1||route==='02.3';
   return false;}
-var DOCK=[['home','Home','home','home'],['journey','Journey','road',''],['budget','Budget','money','08.4'],['team','Team','team','05.3'],['month','Month','cal','12.1']];
+var DOCK=[['home','Home','home','home'],['journey','Journey','road',''],['budget','Budget','money','08.4'],['team','Team','team','t05'],['lib','Library','book','lib']];
+function navBtn(to,label,icon,cnt,hot){return '<button type="button" class="navb'+(route===to?' on':'')+'" data-a="go" data-x="'+to+'">'+ico(icon)+'<span>'+esc(label)+'</span>'+
+  (cnt?'<span class="cnt'+(hot?' hot':'')+'">'+cnt+'</span>':'')+'</button>';}
 function renderNav(){
-  var h='',t=curTab(),al=attention();
-  NAV.forEach(function(g){
-    h+='<div class="navgrp">'+(g.g?'<p>'+esc(g.g)+'</p>':'');
-    (g.items||[]).forEach(function(it){
-      if(it[0]==='start'&&db.meta.setup==='done')return;
-      var c=it[0]==='home'?al.length:0;
-      h+='<button type="button" class="navb'+(route===it[0]?' on':'')+'" data-a="go" data-x="'+it[0]+'">'+ico(it[2])+'<span>'+esc(it[1])+'</span>'+
-        (c?'<span class="cnt'+(al[0].t==='crit'?' hot':'')+'">'+c+'</span>':'')+'</button>';});
-    (g.tabs||[]).forEach(function(n){var tb=TABS_BY[n];
-      h+='<button type="button" class="navb'+(t===n?' on':'')+'" data-a="go" data-x="t'+n+'">'+(tb.ph?'<i class="navph">'+tb.ph+'</i>':ico(tb.ic||'doc'))+'<span>'+esc(tb.nav)+'</span>'+
+  var h='',t=curTab(),al=attention(),tr=trkList(),hid=TRK.length-tr.length,open=db.l.waiting.filter(function(w){return !w.done;}).length;
+  h+='<div class="navgrp">'+navBtn('home','Home','home',al.length,al.length&&al[0].t==='crit')+(db.meta.setup==='done'?'':navBtn('start','First-time setup','star'))+
+    navBtn('04.4','My page','heart')+navBtn('12.1','This month','cal')+navBtn('summary','Monthly summary','send')+'</div>';
+  h+='<div class="navgrp"><p>What I keep up</p>'+tr.map(function(x){return navBtn(x[0],x[1],x[2],x[0]==='05.5'?open:0);}).join('')+
+    ((hid||db.meta.allTrack)?'<button type="button" class="navb navmore" data-a="alltrk">'+ico(db.meta.allTrack?'chk':'plus')+'<span>'+(db.meta.allTrack?'Only what I need now':'Show '+hid+' more')+'</span></button>':'')+'</div>';
+  NAVTABS.forEach(function(g){
+    h+='<div class="navgrp"><p>'+esc(g.g)+'</p>';
+    g.tabs.forEach(function(n){var tb=TABS_BY[n];
+      h+='<button type="button" class="navb'+(t===n&&!isRead(route)?' on':'')+'" data-a="go" data-x="t'+n+'">'+(tb.ph?'<i class="navph">'+tb.ph+'</i>':ico(tb.ic||'doc'))+'<span>'+esc(tb.nav)+'</span>'+
         (tb.ph&&db.meta.phase===tb.ph?'<span class="cnt">Here</span>':'')+'</button>';});
     h+='</div>';});
+  if((db.meta.phase||0)<=1)h+='<div class="navgrp"><p>Getting started</p>'+navBtn('01.2',scrTitle('01.2'),'chk')+navBtn('02.5',scrTitle('02.5'),'doc')+navBtn('02.6',scrTitle('02.6'),'doc')+'</div>';
+  h+='<div class="navgrp"><p>Read & look up</p>'+navBtn('lib','Library','book')+navBtn('03.1',scrTitle('03.1'),'find')+navBtn('03.3',scrTitle('03.3'),'doc')+'</div>';
+  h+='<div class="navgrp"><p>This companion</p>'+navBtn('setup','Settings','set')+'</div>';
   $('nav').innerHTML=h;
   var dock=DOCK.map(function(d){var to=d[3]||journeyGo(),on=dockOn(d[0]);
     return {on:on,to:to,l:d[1],ic:d[2],c:d[0]==='home'?al.length:0};});
@@ -2776,7 +2922,7 @@ function renderNav(){
 function renderAll(){
   renderNav();var h;
   if(route==='home')h=vHome();else if(route==='summary')h=vSummary();else if(route==='setup')h=vSetup();else if(route==='start')h=vStart();
-  else if(route==='find')h=vFind();else if(PG[route])h=vPage(route);else h=vTab(route.slice(1));
+  else if(route==='find')h=vFind();else if(route==='lib')h=vLib();else if(PG[route])h=vPage(route);else h=vTab(route.slice(1));
   $('view').innerHTML=h;
   try{document.title=(PG[route]?scrTitle(route)+' \u00b7 ':'')+PRODUCT;}catch(e){}
   if(route==='home')setTimeout(deskPaint,60);}
@@ -2784,6 +2930,7 @@ ACT.theme=function(el){db.meta.theme=el.getAttribute('data-x');save();applyTheme
 function applyTheme(){var t=db.meta.theme;
   if(t==='auto')document.documentElement.removeAttribute('data-theme');else document.documentElement.setAttribute('data-theme',t);
   document.documentElement.setAttribute('data-fl','a');            /* the Sunrise look, chosen December 2026 */
+  document.documentElement.setAttribute('data-big',db.meta.big?'1':'0');
   applyLook();}
 /* ---------- the journey rail ---------- */
 function rail(cur){var me=db.meta.phase||0,h='<div class="rail" role="list" aria-label="The seven phases">';
@@ -2825,37 +2972,37 @@ function gauge(pct,center,title,sub,goTo,done){
 function deskPaint(){var a=document.querySelectorAll('.gauge .gp[data-off]');
   for(var x=0;x<a.length;x++)a[x].style.strokeDashoffset=a[x].getAttribute('data-off');DESK.shown=true;}
 function nextThree(al){
-  var out=[],t=todayISO(),wk=weekStart(t),mk=t.slice(0,7);
+  var out=[],t=todayISO(),wk=weekStart(t);
   function add(o){if(out.length<3)out.push(o);}
-  var su=db.meta.setup,nc=nextCutoff(),na=notApproved();
+  var su=db.meta.setup,nc=nextCutoff(),na=notApproved(),sd=stmtDue();
   if(su!=='done')add({ic:'star',k:'First-time setup',t:su?'Pick up at step '+(su+1)+' of 5':'Five steps to get going',d:'Who it is for, the plan date, your team, your services and your staff. Skip what you do not know yet.',cta:su?'Continue':'Start',go:'start'});
-  if(nc&&daysTo(nc)<=2)add({ic:'clock',k:'Payroll cutoff '+inWords(daysTo(nc)),t:'Approve time for your staff',d:na?plural(na,'entry','entries')+' in the hours log not approved yet. Only you approve time.':'Only you approve time and authorize overtime.',cta:'Open the hours log',go:'10.2'});
+  if(nc&&daysTo(nc)<=2)add({ic:'clock',k:'Payroll cutoff '+inWords(daysTo(nc)),t:'Approve time for your staff',d:na?plural(na,'entry','entries')+' in your own hours log not approved yet. Only you approve time.':'Approve it in your FMCS system. Only you approve time and authorize overtime.',cta:'Open timesheets',go:'10.1'});
   if(su==='done'&&!fullName())add({ic:'heart',k:'Start here',t:'Tell us who this is for',d:'Fill in My Person, the heart of the book. It is the first of the two pages to do before anything else.',cta:'Open My Person',go:'04.1'});
   if(su==='done'&&!apd())add({ic:'cal',k:'The one date to circle',t:'Write your Annual Plan Date',d:'Renewal counts down from it, and so do the budget pages.',cta:'Add the date',go:'07.2'});
   al.filter(function(a){return a.t==='crit';}).slice(0,2).forEach(function(a){add({ic:'bell',k:'Needs a look',t:a.k,d:a.w,cta:'Open',go:a.go});});
   if(!db.l.staff.length)add({ic:'team',k:'My circle',t:'List your staff',d:'Add each person who provides support. Their renewal dates feed the credential tracker.',cta:'Open the staff directory',go:'05.2'});
   var soon=db.l.preps.filter(function(p){var n=daysTo(p.date);return n!==null&&n>=0&&n<=3;})[0];
   if(soon)add({ic:'sess',k:'Meeting '+inWords(daysTo(soon.date)),t:'Get ready for your Support Broker meeting',d:'Open the monthly summary and your questions.',cta:'Open the summary',go:'summary'});
-  if(!db.l.checkins.some(function(c){return c.week===wk;})&&fullName())add({ic:'chk',k:'This week',t:'Five-minute check-in',d:'How the week went, and what to bring up with your team.',cta:'Check in',act:'new',x:'checkins'});
-  if(!db.l.months.some(function(m){return m.month===mk;})&&db.l.services.length)add({ic:'cal',k:mName(mk),t:'Do the monthly read',d:'Three reads, twenty minutes: the budget, credentials, and the four weeks.',cta:'Open the month',go:'12.1'});
+  if(sd&&su==='done')add({ic:'money',k:mName(sd),t:'Enter the FMCS statement',d:'Two numbers from last month\u2019s statement tell you if the budget is on pace. No daily log to keep.',cta:'Enter it',act:'stmt',x:sd});
+  if(fullName()&&!db.l.log.some(function(c){return c.kind==='Weekly check-in'&&c.date>=wk;}))add({ic:'chk',k:'This week',t:'Five-minute check-in',d:'How the week went, and what to bring up with your team.',cta:'Check in',act:'checkin',x:''});
   var five=0;for(var i=0;i<5;i++)if(db.c['01.2.'+i])five++;
-  if(five<5)add({ic:'star',k:'First five steps',t:five+' of 5 done',d:'Check these off in your first week or two. Nothing else has to happen yet.',cta:'Open the steps',go:'01.2'});
+  if(five<5&&(db.meta.phase||0)<=2)add({ic:'star',k:'First five steps',t:five+' of 5 done',d:'Check these off in your first week or two. Nothing else has to happen yet.',cta:'Open the steps',go:'01.2'});
   al.filter(function(a){return a.t!=='crit';}).forEach(function(a){add({ic:'bell',k:'Needs a look',t:a.k,d:a.w,cta:'Open',go:a.go});});
-  add({ic:'book',k:'Keep going',t:db.meta.phase?'Phase '+db.meta.phase+': '+PHASES[db.meta.phase].t:'See the journey ahead',d:db.meta.phase?PHASES[db.meta.phase].d:'Seven phases, from enrollment to a steady monthly rhythm.',cta:'Open',go:journeyGo()});
-  add({ic:'doc',k:'Reference',t:'Words & Services',d:'Every acronym decoded, every service explained.',cta:'Open the glossary',go:'03.1'});
+  if(!out.length)add({ic:'chk',k:'All clear',t:'Nothing needs you today',d:'No deadlines this week, no expiring credentials, no follow-ups past their day.',cta:'See this month',go:'12.1'});
   return out;}
 function attnList(al,n){
   if(!al.length)return emptyBox('chk','Nothing needs a look','No expiring credentials, late action items or budget warnings.','',true);
   return al.slice(0,n).map(function(a){
     return '<button type="button" class="attn" data-a="go" data-x="'+a.go+'"><i class="'+a.t+'"></i><span><span class="attnk">'+esc(a.k)+'</span><span class="attnw">'+esc(a.w)+'</span></span></button>';}).join('')+
     (al.length>n?'<div class="attnmore">'+(al.length-n)+' more on their own pages</div>':'');}
+function dayWord(d){var n=daysTo(d),x=dOf(d);return n===0?'Today':n===1?'Tomorrow':DOW[x.getDay()].slice(0,3)+' '+x.getDate();}
 function vHome(){
   var d=new Date(),hr=d.getHours(),greet=hr<12?'Good morning':hr<18?'Good afternoon':'Good evening',nm=who();
   var al=attention(),tot=budgetTotal(),sp=spentSoFar(),el=elapsed(),a=apd(),t=todayISO(),g1,g2,g3;
-  if(tot&&planYear()){var up=sp.v/tot*100;g1=gauge(up,Math.round(up)+'%','Budget used',el!==null?'year is '+Math.round(el*100)+'% along':'',"08.4",false);}
-  else g1=gauge(0,'\u2014','Budget used',tot?'Add your plan dates':'Add your services','08.4');
-  var ma=monthAuth(),mu=hoursIn(t.slice(0,8)+'01',t.slice(0,8)+'31');
-  g2=gauge(ma?mu/ma*100:0,hrs(mu),'Hours this month',ma?'of '+hrs(ma)+' authorized':'no authorized hours yet','08.5',false);
+  var wk=upcoming(t,addDays(t,7)),bv=budgetVerdict();
+  g1=gauge(Math.min(100,wk.length*25),String(wk.length),'This week',wk.length?dayWord(wk[0].d)+': '+wk[0].t:'nothing dated','00.4',false);
+  if(tot&&planYear()){var up=sp.v/tot*100;g2=gauge(up,Math.round(up)+'%','Budget used',bv.k==='idle'?(el!==null?'year is '+Math.round(el*100)+'% along':''):bv.t,'08.3',false);}
+  else g2=gauge(0,'\u2014','Budget used',tot?'Add your plan dates':'Add your services','08.4');
   if(a){var n=daysTo(a);g3=gauge(el!==null?el*100:0,String(Math.max(0,n)),'Days to renewal',fmtD(a),'13.2',false);}
   else g3=gauge(0,'\u2014','Days to renewal','Set your Annual Plan Date','07.2');
   var h='<section class="glow bleed"><span class="chipdate">'+esc(DOW[d.getDay()]+', '+MON[d.getMonth()]+' '+d.getDate())+'</span>'+
@@ -2866,30 +3013,23 @@ function vHome(){
       '<span class="acts">'+(x.act?btn(x.cta,x.act,x.x,i===0?'pri':''):btn(x.cta,'go',x.go,i===0?'pri':''))+'</span></div>';}).join('')+'</div>';
   if(MEMONLY)h+='<div class="note warn homen"><b>This browser is not keeping your entries.</b> <span>Private browsing or a blocked setting stops this device from saving. What you type stays only while this page is open. Save a backup file in Settings before you close.</span></div>';
   else if(db.meta.sample)h+='<div class="note info homen"><b>You are looking at a sample family.</b> <span>Every name and number here is made up, so you can see how the pages fill in. Clear it in Settings when you are ready to start your own.</span></div>';
-  else if(hasData()&&(!db.meta.backupAt||Date.now()-db.meta.backupAt>30*864e5))h+='<div class="note homen"><b>Your entries live on this device only.</b> <span>If the browser is cleared or the device is lost, they go with it. Save a backup file once a month. '+
-    '<a href="#setup" data-a="go" data-x="setup">Open Settings</a></span></div>';
-  h+='<div class="sechd">The <em>journey</em></div><div class="card pad">'+rail(0)+'<p class="railcap">'+(db.meta.phase?'You marked Phase '+db.meta.phase+', '+esc(PHASES[db.meta.phase].t)+'. Tap a phase to open its tab.':'Seven phases, from enrollment to a steady monthly rhythm. Mark where you are on '+tx('[The journey]{02.3}')+'.')+'</p></div>';
-  var up2=upcoming(t,addDays(t,75));
-  if(up2.length){h+='<div class="sechd">Coming <em>up</em></div><div class="weekb">'+up2.slice(0,8).map(function(m){var dd=dOf(m.d);
-    return '<button type="button" class="wk" data-a="go" data-x="'+m.go+'"><span class="dt"><b>'+dd.getDate()+'</b><span>'+MON3[dd.getMonth()]+'</span></span><span><span class="nm">'+esc(m.t)+'</span>'+
-      '<span class="ty" style="display:block">'+esc(m.s||inWords(daysTo(m.d)))+'</span></span></button>';}).join('')+'</div>';}
+  else if(bkDue())h+=bkCard();
+  else if(!hasData())h+='<div class="note homen"><b>Already use this on another device?</b> <span>Bring your entries over with a backup file. <a href="#setup" data-a="move">See how</a></span></div>';
+  if(rulesStale())h+='<div class="note warn homen"><b>Rules in this companion were last checked on '+esc(fmtD(RULES.checked))+'.</b> <span>The state\u2019s new fiscal year started July 1. Confirm limits and deadlines with your Support Broker before you act on them.</span></div>';
+  h+='<div class="sechd">This <em>week</em></div><div class="grid g2 homeg">'+homeWeek(wk)+homeExp()+'</div>';
+  h+='<div class="sechd">Money & <em>requests</em></div><div class="grid g2 homeg">'+homeBudget(bv)+homeWait()+'</div>';
   var qs=db.l.questions.filter(function(q){return !q.done;});
   h+='<div class="grid g23" style="margin-top:34px"><div class="card"><div class="cardhd"><h3>Needs a look</h3>'+
     (al.length?'<span class="sub">'+plural(al.length,'item')+'</span>':'<span class="pill ok">All clear</span>')+'</div><div class="cardbd">'+attnList(al,5)+'</div></div>'+
     '<div class="card"><div class="cardhd"><h3>For my Support Broker</h3><span class="sub">'+plural(qs.length,'open question')+'</span></div><div class="cardbd">'+
     (qs.length?'<ul class="bul qsl">'+qs.slice(0,4).map(function(q){return '<li>'+esc(q.text)+'</li>';}).join('')+'</ul>':'<p class="mutedp">Questions you save anywhere in the book collect here, ready for the next meeting.</p>')+
     '<div class="row" style="margin-top:14px">'+btn('Monthly summary','go','summary','pri sm','send')+btn('Add a question','new','questions','sm','plus')+'</div></div></div></div>';
-  var st=db.l.staff.length,ex=expiring(90).length;
-  h+='<div class="sechd">At a <em>glance</em></div><div class="tiles">'+
-    tile('Staff',String(st),st?(ex?plural(ex,'date')+' to renew in 90 days':'credentials current'):'none listed yet',ex?'crt':'','05.3')+
-    tile('Hours this month',hrs(mu),ma?'of '+hrs(ma)+' authorized':'no authorized hours yet','','10.2')+
-    tile('Budget left',tot?money(tot-sp.v):'\u2014',tot?'of '+money(tot)+(sp.est&&sp.any?', estimated':''):'add your services',(tot&&sp.v>tot)?'crt':'','08.4')+
-    tile('Open action items',String(db.l.actions.filter(function(x){return !x.done;}).length),'from your monthly meeting','','12.7')+'</div>';
+  h+='<div class="sechd">My <em>pages</em></div>'+homePages();
   return h;}
 function hasData(){var k;for(k in db.f)if(String(db.f[k]||'').trim())return true;for(k in db.l)if(db.l[k].length)return true;return false;}
 
 /* ---------- a tab opener, and a page ---------- */
-function seqStep(r,dir){var i=SEQ.indexOf(r);if(i<0)return '';var j=i+dir;return (j>=0&&j<SEQ.length)?SEQ[j]:'';}
+function seqStep(r,dir){var S=SEQ.indexOf(r)>-1?SEQ:LIBSEQ,i=S.indexOf(r);if(i<0)return '';var j=i+dir;return (j>=0&&j<S.length)?S[j]:'';}
 function seqLabel(r){if(PG[r])return scrTitle(r);var t=TABS_BY[r.slice(1)];return (t.ph?'Phase '+t.ph+' \u00b7 ':'')+t.t;}
 function pager(r){var p=seqStep(r,-1),n=seqStep(r,1);
   function sm(x,dir){if(PG[x])return dir<0?'Previous':'Next';var t=TABS_BY[x.slice(1)];return dir<0?'Overview':(t.ph?'Next phase':'Next part');}
@@ -2906,23 +3046,26 @@ function vTab(n){
   if(t.ph)h+='<div class="card pad railc">'+rail(t.ph)+'<div class="row railrow"><span class="mutedp">'+esc(PHASES[t.ph].d)+'</span>'+
     (db.meta.phase===t.ph?'<span class="pill ok">We are here</span>':btn('We are here now','phase',t.ph,'sm'))+'</div></div>';
   if(t.before)h+='<div class="note bn before"><b>'+tx(scrWord(t.before[0]))+'</b><span>'+tx(scrWord(t.before[1]))+'</span></div>';
-  KINDS.forEach(function(k){var a=ps.filter(function(x){return kindOf(x.id)===k[0];});if(!a.length)return;
+  KINDS.forEach(function(k){if(k[0]==='know')return;var a=ps.filter(function(x){return kindOf(x.id)===k[0];});if(!a.length)return;
     h+='<div class="kgrp"><div class="khd"><span class="kbadge k-'+k[0]+'">'+k[1]+'</span><span>'+k[2]+'</span></div><div class="card pglist">'+a.map(pgRow).join('')+'</div></div>';});
+  var rd=readPages(t);
+  if(rd.length)h+='<details class="reads kgrp"'+(rd.length===ps.length?' open':'')+'><summary><span class="kbadge k-know">Read</span><span>'+plural(rd.length,'short read')+' about this '+(t.ph?'phase':'part')+'</span></summary>'+
+    '<div class="card pglist">'+rd.map(pgRow).join('')+'</div></details>';
   return h+pager('t'+n);}
-function revLine(pg){
-  if(pg.id==='03.3'||pg.id==='08.7')return '<p class="fine rev">Service names, self-direction marks and limits on this page were checked on '+fmtD(DDA_SRC.date)+' against '+esc(DDA_SRC.t)+'. Rules change: confirm with your team before you act.</p>';
-  if(pg.tag)return '<p class="fine rev">Written from the DDA Self-Directed Services Manual revised May 11, 2026. Rules change: confirm with your team before you act.</p>';
+function revLine(pg){var old=rulesStale()?' The state\u2019s fiscal year has turned over since then.':'';
+  if(pg.id==='03.3'||pg.id==='08.7')return '<p class="fine rev">Service names, self-direction marks and limits on this page were checked on '+fmtD(DDA_SRC.date)+' against '+esc(DDA_SRC.t)+'.'+old+' Rules change: confirm with your team before you act.</p>';
+  if(pg.tag)return '<p class="fine rev">Written from the DDA Self-Directed Services Manual revised May 11, 2026. A line marked \u201cChecked\u201d was read against the DDA\u2019s own pages on that day; the rest is from the planner.'+old+' Confirm with your team before you act.</p>';
   return '';}
 function vPage(id){
-  var pg=PG[id],S=SCR[id]||pg,t=pg.tab,loose=t.n==='00',kd=KINDS.filter(function(q){return q[0]===kindOf(id);})[0];
-  var h=hd((loose?'Keep on hand':tabName(t))+' \u00b7 '+kd[1],S.t,S.s,btn('Print','print',id,'','print'));
+  var pg=PG[id],S=SCR[id]||pg,t=pg.tab,loose=t.n==='00',kd=KINDS.filter(function(q){return q[0]===kindOf(id);})[0],rd=kindOf(id)==='know';
+  var h=hd(rd?'Library \u00b7 '+tabName(t):(loose?'Keep on hand':tabName(t))+' \u00b7 '+kd[1],S.t,S.s,btn('Print','print',id,'','print'));
   var marks='';
   if(pg.bring)marks+='<span class="mark bring">Bring to Support Broker meeting</span>';
   if(pg.share===1)marks+='<span class="mark share">Share with every DSP</span>';
   if(pg.share===2)marks+='<span class="mark share">Bring to every medical visit</span>';
   if(pg.tag)marks+='<span class="mark tagm">'+esc(pg.tag)+'</span>';
-  h+='<div class="pgtop"><button type="button" class="crumb" data-a="go" data-x="'+(loose?'home':'t'+t.n)+'">'+ico('prev')+esc(loose?'Home':tabName(t))+'</button>'+marks+'</div>';
-  if(t.ph)h+='<div class="railslim">'+rail(t.ph)+'</div>';
+  h+='<div class="pgtop"><button type="button" class="crumb" data-a="go" data-x="'+(rd?'lib':loose?'home':'t'+t.n)+'">'+ico('prev')+esc(rd?'Library':loose?'Home':tabName(t))+'</button>'+marks+'</div>';
+  if(t.ph&&!rd)h+='<div class="railslim">'+rail(t.ph)+'</div>';
   var side='';
   if(!loose){var ps=tabPages(t);side='<aside class="ontab noprint" aria-label="Pages in this part"><div class="mono-eb">'+esc(tabName(t))+'</div>';
     KINDS.forEach(function(k){var a=ps.filter(function(x){return kindOf(x.id)===k[0];});if(!a.length)return;
@@ -2969,10 +3112,10 @@ document.addEventListener('input',function(e){
     o.innerHTML=hit.length?'<dl class="bkv gloss">'+hit.slice(0,12).map(function(r){return '<div class="kvr"><dt>'+esc(r[0])+'</dt><dd>'+tx(r[1])+'</dd></div>';}).join('')+'</dl>':
       '<p class="mutedp" style="margin-top:12px">Not in this glossary. Write it in your Notes and ask your CCS or Support Broker.</p>';}
   if(e.target&&e.target.id==='gsearch'){FQ=e.target.value;if(route!=='find'){if(FQ.trim())go('find',true);}else $('view').innerHTML=vFind();}});
-W.myterms=function(){var a=db.l.notes.filter(function(n){return n.kind==='New term';});
+W.myterms=function(){var a=db.l.log.filter(function(n){return n.kind==='New term';});
   return '<div class="card"><div class="cardhd"><h3>My own terms</h3>'+(a.length?'<span class="sub">'+a.length+'</span>':'')+btn('Add a new term','newterm',null,'sm pri','plus')+'</div><div class="cardbd flush">'+
-    (a.length?listRows('notes',a):emptyBox('edit','No terms of your own yet','When a new word shows up on paperwork, write it here.','',true))+'</div></div>';};
-ACT.newterm=function(){recForm('notes','',{kind:'New term'});};
+    (a.length?listRows('log',a):emptyBox('edit','No terms of your own yet','When a new word shows up on paperwork, write it here.','',true))+'</div></div>';};
+ACT.newterm=function(){recForm('log','',{kind:'New term'});};
 W.creds=function(){var a=sorted('staff');
   if(!a.length)return '<div class="card">'+emptyBox('team','No staff listed yet','Add each person who provides support. Their renewal dates show here, with a warning 90 days out.',btn('Add a staff person','new','staff','pri','plus'))+'</div>';
   return '<div class="card"><div class="cardhd"><h3>Credentials</h3><span class="sub">'+plural(expiring(90).length,'date')+' inside 90 days</span>'+btn('Add a staff person','new','staff','sm pri','plus')+'</div>'+
@@ -3008,27 +3151,26 @@ W.budget=function(){
   var tot=budgetTotal(),sp=spentSoFar(),el=elapsed(),p=planYear();
   if(!tot)return '<div class="card">'+emptyBox('money','No budget numbers yet','Add each service in your plan below with its hours and rate, or type the total approved budget. This page works out the rest.','',true)+'</div>';
   var h='<div class="tiles" style="margin-bottom:18px">'+tile('Approved',money(tot),num(db.f['08.4.total'])?'from your PCP':'added up from your services','')+
-    tile('Used so far',sp.any?money(sp.v):'\u2014',sp.any?(sp.est?'estimated: hours times rate':'from your FMCS statements'):'log hours or monthly spending','')+
+    tile('Used so far',sp.any?money(sp.v):'\u2014',sp.any?(sp.est?'estimated: hours times rate':'from your FMCS statements'):'enter a monthly statement','')+
     tile('Left',money(tot-sp.v),p?'until '+fmtD(p.end):'for the plan year',sp.v>tot?'crt':'')+
     tile('Plan year gone',el!==null?Math.round(el*100)+'%':'\u2014',p?fmtD(p.start)+' to '+fmtD(p.end):'add your Annual Plan Date','')+'</div>';
   if(el!==null)h+='<div class="card pad">'+paceBars(sp.v/tot,el,sp.est&&sp.any?'estimated':'')+'<p class="mutedp" style="margin-top:14px">'+
-    (!sp.any?'Nothing logged yet. Log hours on '+tx('{10.2}')+' or monthly spending on '+tx('{08.6}')+'.':sp.v/tot>el+0.1?'Spending is running ahead of the year. Raise it with your Support Broker before it becomes a problem.':
+    (!sp.any?'Nothing entered yet. Enter a monthly FMCS statement on '+tx('{08.3}')+'.':sp.v/tot>el+0.1?'Spending is running ahead of the year. Raise it with your Support Broker before it becomes a problem.':
      sp.v/tot<el-0.2?'Hours are going unused. Ask about cost savings '+tx('{08.2}')+' while there is time to plan.':'On pace. The two bars are close, which is the safe middle.')+'</p></div>';
   return h;};
 W.read=function(){
-  var mk=todayISO().slice(0,7),tot=budgetTotal(),sp=spentSoFar(),el=elapsed(),rec=db.l.months.filter(function(m){return m.month===mk;})[0],told=(rec&&rec.explain)||fv('08.3.read.'+mk);
+  var mk=todayISO().slice(0,7),tot=budgetTotal(),sp=spentSoFar(),el=elapsed(),k='08.3.read.'+mk;
   var h='<div class="card"><div class="cardhd"><h3>This month\u2019s read</h3><span class="sub">'+esc(mName(mk))+'</span></div><div class="cardbd">';
   if(tot&&el!==null){var plan=tot*el;
     h+='<div class="kv"><span>1 \u00b7 Planned to use by now</span><b>'+money(plan)+'</b></div><div class="kv"><span>2 \u00b7 Actually used'+(sp.est&&sp.any?' (estimated from hours)':'')+'</span><b>'+(sp.any?money(sp.v):'\u2014')+'</b></div>'+
       '<div class="kv"><span>3 \u00b7 The difference</span><b>'+(sp.any?(sp.v>plan?money(sp.v-plan)+' over':money(plan-sp.v)+' under'):'\u2014')+'</b></div>';}
   else h+='<p class="mutedp">Add your services and plan dates on '+tx('{08.4}')+' and '+tx('{08.5}')+' and the first two answers fill in here.</p>';
-  h+='<div class="kv"><span>What explains the difference</span><b class="kvt">'+esc(told||'Not written yet')+'</b></div>';
-  return h+'<div class="row" style="margin-top:14px">'+(rec?btn('Open this month\u2019s page','edit','months','sm pri',null,rec.id):btn('Write this month\u2019s read','newmonth',null,'sm pri','plus'))+'</div></div></div>';};
+  return h+'<div class="field" style="margin-top:14px"><label for="'+fid(k)+'">What explains the difference</label><textarea id="'+fid(k)+'" data-f="'+k+'" rows="2">'+esc(fv(k))+'</textarea></div></div></div>';};
 W.hourslog=function(){
   var p=planYear(),sv=db.l.services.filter(function(s){return num(s.hrs);});
   if(!p||!sv.length)return '<div class="card">'+emptyBox('clock','Not enough to show yet',(!p?'Add your plan year dates above. ':'')+(!sv.length?'Add your services with their hours per month on My budget at a glance.':''),btn('Open My budget at a glance','go','08.4','sm'),true)+'</div>';
   var ms=monthsIn(p),t=todayISO().slice(0,7),gone=ms.filter(function(m){return m<=t;}).length;
-  var h='<div class="card"><div class="cardhd"><h3>Hours by service</h3><span class="sub">Month '+Math.min(gone,ms.length)+' of '+ms.length+'</span>'+btn('Log hours','new','hours','sm pri','plus')+'</div><div class="cardbd flush"><div class="tscroll"><table class="tbl hl"><thead><tr><th>Service</th><th class="r">Auth / mo</th>'+
+  var h='<div class="card"><div class="cardhd"><h3>Hours by service</h3><span class="sub">Month '+Math.min(gone,ms.length)+' of '+ms.length+'</span>'+(db.meta.daily?btn('Log hours','new','hours','sm pri','plus'):btn('Add a month from the statement','stmt',prevMonth(),'sm pri','plus'))+'</div><div class="cardbd flush"><div class="tscroll"><table class="tbl hl"><thead><tr><th>Service</th><th class="r">Auth / mo</th>'+
     ms.map(function(m,i){return '<th class="r'+(m===t?' nowc':'')+'">M'+(i+1)+'<div class="sub2">'+MON3[+m.slice(5,7)-1]+'</div></th>';}).join('')+'<th class="r">\u0394 to date</th></tr></thead><tbody>';
   sv.forEach(function(s){var used=0;
     h+='<tr><td class="nm">'+esc(s.name)+'</td><td class="r num">'+hrs(s.hrs)+'</td>'+ms.map(function(m){var u=hoursIn(m+'-01',m+'-31',s.name);used+=(m<=t?u:0);
@@ -3066,21 +3208,21 @@ W.weekcheck=function(){var w=weekTotals().slice(0,8);
     w.map(function(x){return '<tr><td>'+esc(fmtD(x.week))+'</td><td class="nm">'+esc(x.staff)+'</td><td class="r num">'+hrs(x.h)+'</td><td>'+
       (x.rel?(x.h>40?'<span class="pill crit">Over 40 for a relative</span>':'<span class="pill ok">Within 40</span>'):'<span class="mutedp">Not a relative</span>')+'</td></tr>';}).join('')+'</tbody></table></div></div></div>';};
 W.month=function(){
-  var mk=todayISO().slice(0,7),tot=budgetTotal(),sp=spentSoFar(),el=elapsed(),ex=expiring(90),t=todayISO(),up=upcoming(t,mk+'-31');
-  var rec=db.l.months.filter(function(m){return m.month===mk;})[0];
-  var h='<div class="card"><div class="cardhd"><h3>'+esc(mName(mk))+'</h3>'+(rec?btn('Open this month\u2019s page','edit','months','sm pri',null,rec.id):btn('Start this month\u2019s page','newmonth',null,'sm pri','plus'))+'</div><div class="cardbd">';
+  var t=todayISO(),mk=t.slice(0,7),tot=budgetTotal(),sp=spentSoFar(),el=elapsed(),ex=expiring(90),up=upcoming(t,mk+'-31'),k='08.3.read.'+mk;
+  var wk=db.l.log.filter(function(c){return c.kind==='Weekly check-in'&&String(c.date).slice(0,7)===mk;}).sort(function(a,b){return a.date<b.date?-1:1;});
+  var raise=db.l.log.filter(function(c){return c.bring;}),qs=db.l.questions.filter(function(q){return !q.done;});
+  var h='<div class="card"><div class="cardhd"><h3>'+esc(mName(mk))+'</h3>'+btn('Monthly summary','go','summary','sm','send')+'</div><div class="cardbd">';
   h+='<div class="mono-eb">1 \u00b7 The budget read</div>';
   if(tot&&el!==null)h+='<div class="kv"><span>Planned to use by now</span><b>'+money(tot*el)+'</b></div><div class="kv"><span>Actually used'+(sp.est&&sp.any?' (estimated)':'')+'</span><b>'+(sp.any?money(sp.v):'\u2014')+'</b></div>'+
-    '<div class="kv"><span>What explains the difference</span><b class="kvt">'+esc(rec&&rec.explain?rec.explain:'Not written yet')+'</b></div>';
-  else h+='<p class="mutedp">Add services and plan dates in Tab 08 and the numbers appear here.</p>';
+    '<div class="field" style="margin-top:12px"><label for="'+fid(k)+'">What explains the difference</label><textarea id="'+fid(k)+'" data-f="'+k+'" rows="2">'+esc(fv(k))+'</textarea></div>';
+  else h+='<p class="mutedp">Add services and plan dates under Budget Planning and the numbers appear here.</p>';
   h+='<div class="mono-eb" style="margin-top:20px">2 \u00b7 Credentials expiring in 90 days</div>'+(ex.length?ex.map(function(e){return '<div class="kv"><span>'+esc(e.who+' \u00b7 '+e.what)+'</span><b><span class="pill '+e.t+'">'+esc(e.n<0?'Expired':fmtD(e.date))+'</span></b></div>';}).join(''):'<p class="mutedp">None. Every date on file is more than 90 days out.</p>');
-  h+='<div class="mono-eb" style="margin-top:20px">3 \u00b7 The four weeks</div>';
-  if(rec&&(rec.w1||rec.w2||rec.w3||rec.w4))h+=[1,2,3,4].map(function(i){return rec['w'+i]?'<div class="kv"><span>Week '+i+'</span><b class="kvt">'+esc(rec['w'+i])+'</b></div>':'';}).join('');
-  else h+='<p class="mutedp">Coverage, gaps and changes, what went well and what needs attention. Write them on this month\u2019s page.</p>';
+  h+='<div class="mono-eb" style="margin-top:20px">3 \u00b7 The weeks</div>'+(wk.length?wk.map(function(c){return '<div class="kv"><span>Week of '+esc(fmtDs(weekStart(c.date)))+'</span><b class="kvt">'+esc(c.text)+'</b></div>';}).join(''):'<p class="mutedp">No check-ins this month yet. Five minutes a week is enough.</p>')+
+    '<div class="row" style="margin-top:12px">'+btn('This week\u2019s check-in','checkin',null,'sm pri','plus')+btn('Open my log','go','12.5','sm')+'</div>';
   h+='<div class="mono-eb" style="margin-top:20px">Dates ahead this month</div>'+(up.length?up.map(function(x){return '<div class="kv"><span>'+esc(fmtDs(x.d)+' \u00b7 '+x.t)+'</span><b class="kvt">'+esc(x.s)+'</b></div>';}).join(''):'<p class="mutedp">Nothing else dated this month.</p>');
-  if(rec&&rec.raise)h+='<div class="mono-eb" style="margin-top:20px">To raise at the Support Broker meeting</div><p class="bp">'+esc(rec.raise)+'</p>';
-  return h+'</div></div>'+listCard('months',{title:'Earlier months'});};
-ACT.newmonth=function(){recForm('months','',{month:todayISO().slice(0,7)});};
+  h+='<div class="mono-eb" style="margin-top:20px">To raise at the Support Broker meeting</div>'+((raise.length||qs.length)?'<ul class="bul">'+raise.map(function(c){return '<li>'+esc(c.text)+'</li>';}).concat(qs.map(function(q){return '<li>'+esc(q.text)+'</li>';})).join('')+'</ul>':
+    '<p class="mutedp">Nothing flagged yet. Tick \u201cBring this up at my next meeting\u201d on a log entry, or save a question.</p>');
+  return h+'</div></div>';};
 W.schedule=function(){var days=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'];
   return '<div class="card"><div class="tscroll"><table class="tbl wct"><thead><tr><th>Day</th><th>Who / hours</th><th>Notes</th></tr></thead><tbody>'+
     days.map(function(d){var k='12.2.'+d.slice(0,3).toLowerCase();return '<tr><td class="nm">'+d+'</td><td><input class="cellin" data-f="'+k+'.w" id="'+fid(k+'.w')+'" aria-label="'+d+': who and hours" value="'+esc(fv(k+'.w'))+'"></td>'+
@@ -3098,9 +3240,9 @@ function pageText(pg){var out=[pg.t,pg.s||''];
   pg.b.forEach(function(b){JSON.stringify(b.slice(1)).replace(/"((?:[^"\\]|\\.){4,})"/g,function(m,s){out.push(s);return m;});});
   return out.join(' \u2022 ').replace(/\{[\d.]+\}/g,'').replace(/\\u2014/g,'\u2014');}
 function vFind(){
-  var q=FQ.trim().toLowerCase(),h=hd('Search','Find it in the book',q?'Pages that mention \u201c'+FQ.trim()+'\u201d.':'Type in the search box to look through every page, the glossary and the DDA services.');
+  var q=FQ.trim().toLowerCase(),h=hd('Search','Find it here',q?'Pages that mention \u201c'+FQ.trim()+'\u201d.':'Type in the search box to look through every page, the glossary and the DDA services.');
   if(!q)return h;
-  var hits=[];SEQ.concat(['00.4']).forEach(function(r){if(!PG[r])return;
+  var hits=[];SEQ.concat(LIBSEQ,['00.4']).forEach(function(r){if(!PG[r])return;
     var tx0=[r].concat(ABSORB[r]||[]).map(function(x){return pageText(PG[x]);}).join(' \u2022 '),i=tx0.toLowerCase().indexOf(q);
     if(i>-1)hits.push({id:r,sn:tx0.slice(Math.max(0,i-60),i+110)});});
   var gl=GLOSS.filter(function(r){return (r[0]+' '+r[1]).toLowerCase().indexOf(q)>-1;}).slice(0,6);
@@ -3122,7 +3264,7 @@ function vFind(){
 var DSV={f:'all',q:''};
 function inPlan(name){return db.l.services.some(function(s){return s.name===name;});}
 function svcRow(i){var tg=DDA_TAG[i[2]],mine=inPlan(i[0]);
-  return '<div class="svr"><div class="svh"><b>'+esc(i[0])+'</b><span class="pill '+tg[0]+' flat">'+esc(tg[1])+'</span>'+(mine?'<span class="pill warn flat">In my plan</span>':'')+'</div><p>'+esc(i[1])+'</p></div>';}
+  return '<div class="svr"><div class="svh"><b>'+esc(i[0])+'</b><span class="pill '+tg[0]+' flat">'+esc(tg[1])+'</span>'+(mine?'<span class="pill warn flat">In my plan</span>':'')+'</div><p>'+esc(i[1])+stampFor(i[1])+'</p></div>';}
 function svcList(){
   var q=DSV.q.trim().toLowerCase(),n=0,h='';
   DDA.forEach(function(g){var a=g.items.filter(function(i){
@@ -3141,7 +3283,7 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='dsq'){
 
 /* ---------- one glossary, A to Z ---------- */
 W.glossall=function(){var a=GLOSS.slice().sort(function(x,y){return x[0].toLowerCase()<y[0].toLowerCase()?-1:1;});
-  return '<dl class="bkv gloss">'+a.map(function(r){return '<div class="kvr"><dt>'+esc(r[0])+'</dt><dd>'+tx(r[1])+'</dd></div>';}).join('')+'</dl>';};
+  return '<dl class="bkv gloss">'+a.map(function(r){return '<div class="kvr"><dt>'+esc(r[0])+'</dt><dd>'+tx(r[1])+stampFor(r[1])+'</dd></div>';}).join('')+'</dl>';};
 
 /* ---------- goods and services log ---------- */
 W.goods=function(){
@@ -3157,13 +3299,13 @@ W.goods=function(){
     '<div class="note bn"><b>The tie that binds</b><span>Every purchase must tie to a goal in your PCP and stay within your approved allocation. Your Support Broker and FMCS help you set these up correctly. A request for other goods and services cannot be submitted while a plan is in auto-extend.</span></div>';};
 
 /* ---------- payroll: what is next ---------- */
-W.paynext=function(){
+W.paynext=function(o){
   var t=todayISO(),nc=nextCutoff(),pd=payDates(t,addDays(t,62)).filter(function(p){return p.k==='pay';})[0],na=notApproved();
-  if(!nc&&!pd)return '<p class="mutedp">Add the next cutoff and pay date above. Home then shows each one as it comes up, and they join your calendar file.</p>';
+  if(!nc&&!pd)return (o&&o.far)?'':'<p class="mutedp">Add the next cutoff and pay date above. Home then shows each one as it comes up, and they join your calendar file.</p>';
   return '<div class="card pad"><div class="kv"><span>Next cutoff for approving time</span><b>'+(nc?esc(fmtD(nc)+' \u00b7 '+inWords(daysTo(nc))):'\u2014')+'</b></div>'+
     '<div class="kv"><span>Next pay day</span><b>'+(pd?esc(fmtD(pd.d)+' \u00b7 '+inWords(daysTo(pd.d))):'\u2014')+'</b></div>'+
-    '<div class="kv"><span>Hours entries not approved yet</span><b>'+na+'</b></div>'+
-    '<div class="row" style="margin-top:14px">'+btn('Open the hours log','go','10.2','sm')+'</div></div>';};
+    (db.meta.daily?'<div class="kv"><span>Entries in my own log not approved yet</span><b>'+na+'</b></div><div class="row" style="margin-top:14px">'+btn('Open my hours log','go','10.2','sm')+'</div>':
+      '<p class="mutedp" style="margin-top:10px">Approve time in your FMCS system before each cutoff.</p>')+'</div>';};
 
 /* ---------- the new-staff packet ---------- */
 var PACKET=['04.2','11.3','15.1','15.2','15.3','15.4'];
@@ -3173,7 +3315,8 @@ W.packet=function(){return '<div class="card pad pkt"><div class="mono-eb">New-s
 /* ---------- first-time setup: five steps, each one skippable ---------- */
 var SETUP=[
   ['Who this is for','The person all of this is about. A first name is enough to start.',function(){
-    return fieldsCard([['04.1.name','Full name'],['04.1.goes','Goes by / nickname'],['04.1.waiver','Waiver program','sel:|Community Pathways Waiver','Since October 2025 the DDA runs one waiver program.']],2);}],
+    return fieldsCard([['04.1.name','Full name'],['04.1.goes','Goes by / nickname'],['04.1.waiver','Waiver program','sel:|Community Pathways Waiver','Since October 2025 the DDA runs one waiver program.']],2)+
+      '<div class="row" style="margin-top:14px">'+btn(db.meta.big?'Back to standard text':'Make the text larger','big',null,'sm')+btn('I already use this on another device','move',null,'sm')+'</div>';}],
   ['The one date to circle','Your Annual Plan Date is on your Person-Centered Plan. It is the day the plan renews, and it matters more than almost anything here.',function(){
     return fieldsCard([['07.2.apd','Annual Plan Date','date','Not sure? Skip this and ask your CCS.']],2)+(apd()?W.countdown({}):'');}],
   ['Your team','The three people to call first. Names and numbers are enough.',function(){
@@ -3196,6 +3339,246 @@ function vStart(){
 ACT.setupgo=function(el){var x=Math.max(0,Math.min(4,+el.getAttribute('data-x')||0));if(db.meta.setup==='done')STEPV=x;else{db.meta.setup=x;save();}renderAll();window.scrollTo(0,0);};
 ACT.setupdone=function(){db.meta.setup='done';save();go('home');toast('Setup done. Home now shows what to do next.');};
 ACT.setupagain=function(){STEPV=0;go('start');};
+
+</script>
+<script>
+/* =====================================================================
+   ADDED IN 1.2: Home built around this week, the Library, one log, the
+   Waiting on list, the monthly FMCS statement check, dated rules, incident
+   steps, a page for the person, larger text, and backups that are hard
+   to skip.
+   ===================================================================== */
+
+/* ---------- what a family keeps up, shown for the phase they are in ----------
+   [page, label, icon, first phase, last phase, the list that holds its entries] */
+var TRK=[['05.5','Waiting on','inbox',0,9,'waiting'],['12.5','My log','edit',0,9,'log'],['08.3','Monthly budget check','money',3,9,'spend'],
+  ['05.3','Staff credentials','team',4,9,'staff'],['10.2','Hours & timesheets','clock',5,9,'hours'],['11.1','Mileage','car',6,9,'miles'],
+  ['08.7','Goods & services','money',3,9,'goods'],['08.5','Service hours','clock',3,9,''],['12.2','Weekly staff schedule','cal',5,9,''],
+  ['12.3','Appointments','cal',0,9,'appts'],['12.4','Medications','heart',0,9,'meds'],['11.4','Incident records','bell',0,9,'incidents'],
+  ['13.2','Plan date countdown','cal',2,9,''],['00.4','Year at a glance','cal',0,9,''],['09.3','Hiring: candidates','team',4,4,'']];
+function trkOn(id){var x=TRK.filter(function(r){return r[0]===id;})[0],p=db.meta.phase||1;
+  if(!x||db.meta.allTrack)return true;
+  if(p>=x[3]&&p<=x[4])return true;
+  return !!(x[5]&&p<x[3]&&db.l[x[5]]&&db.l[x[5]].length);}      /* something already entered keeps its page in view */
+function trkList(){return TRK.filter(function(x){return trkOn(x[0]);});}
+ACT.alltrk=function(){db.meta.allTrack=!db.meta.allTrack;save();repaint();
+  toast(db.meta.allTrack?'Showing every page you can keep up':'Showing only what this phase needs');};
+
+/* ---------- a rule or a dollar limit says when it was last checked ---------- */
+var STAMP_V=[/\$5,000/,/\$500/,/40 hours/,/10 (hrs|hours)/,/4 hours a month/],
+    STAMP_P=[/30 days.? notice/,/12 months from the last signature/,/at least 18 years old/i,/past 7 years/,/may exceed 40 hours/,/auto-extends/,/Support Broker is then required/];
+function stampFor(s){s=String(s||'');var k='';
+  if(STAMP_P.some(function(r){return r.test(s);}))k='p';else if(STAMP_V.some(function(r){return r.test(s);}))k='v';
+  if(!k)return '';
+  if(k==='p')return ' <span class="stamp p">From the planner, not re-checked. Confirm before you act.</span>';
+  return ' <span class="stamp '+(rulesStale()?'old':'v')+'">Checked '+fmtD(RULES.checked)+(rulesStale()?'. The fiscal year has turned over since; ask your Support Broker.':'')+'</span>';}
+function rulesLine(){return 'Rules and limits in this companion were last checked on '+fmtD(RULES.checked)+' against the DDA Self-Directed Services Manual (revised May 11, 2026) and the DDA\u2019s own pages. '+
+  'A line marked \u201cChecked\u201d was read against those on that day. A line marked \u201cFrom the planner\u201d was not. The state\u2019s fiscal year starts July 1, and that is when this companion asks for a fresh check.';}
+
+/* ---------- Home ---------- */
+function wrow(to,day,hot,title,sub){return '<button type="button" class="wrow" data-a="go" data-x="'+to+'"><span class="wday'+(hot?' '+hot:'')+'">'+esc(day)+'</span><span class="wmain"><b>'+esc(title)+'</b>'+
+  (sub?'<span>'+esc(sub)+'</span>':'')+'</span>'+ico('next')+'</button>';}
+function homeWeek(wk){
+  var h='<div class="card"><div class="cardhd"><h3>Dated this week</h3>'+(wk.length?'<span class="sub">'+plural(wk.length,'thing')+'</span>':'')+btn('The year','go','00.4','sm','cal')+'</div><div class="cardbd'+(wk.length?' flush':'')+'">';
+  if(!wk.length)h+=emptyBox('cal','Nothing dated in the next seven days','Payroll cutoffs, appointments, meetings and days to check back show here as they come up.','',true);
+  else h+=wk.slice(0,7).map(function(m){return wrow(m.go,dayWord(m.d),daysTo(m.d)===0?'now':'',m.t,m.s);}).join('')+(wk.length>7?'<div class="attnmore">'+(wk.length-7)+' more this week</div>':'');
+  return h+'</div></div>';}
+function homeExp(){
+  var ex=expiring(90),a=apd(),n=a?daysTo(a):null,rows='',st=db.l.staff.length;
+  ex.slice(0,5).forEach(function(e){rows+=wrow('05.3',e.n<0?'Expired':e.n===0?'Today':plural(e.n,'day'),e.t==='crit'?'hot':'',e.who,e.what+' \u00b7 '+fmtD(e.date));});
+  if(a&&n<=90)rows+=wrow('13.2',n<0?'Passed':n===0?'Today':plural(n,'day'),n<=30?'hot':'','Plan renewal','Annual Plan Date '+fmtD(a));
+  return '<div class="card"><div class="cardhd"><h3>Expiring</h3>'+(rows?'<span class="sub">inside 90 days</span>':(st?'<span class="pill ok">Nothing soon</span>':''))+'</div><div class="cardbd'+(rows?' flush':'')+'">'+
+    (rows||emptyBox('chk',st?'Every date on file is more than 90 days out':'No staff dates yet',st?'Credentials and your plan date are watched for you.':'Add your staff and their renewal dates. This card then warns you 90 days ahead.',st?'':btn('Add staff','go','05.2','sm'),true))+'</div></div>';}
+function homeBudget(bv){
+  var sd=stmtDue(),has=bv.used!==undefined,h='<div class="card"><div class="cardhd"><h3>Budget</h3><span class="pill '+bv.k+'">'+esc(bv.t)+'</span></div><div class="cardbd">';
+  if(has)h+=paceBars(bv.used,bv.el,bv.est?'estimated':'');
+  h+='<p class="mutedp" style="margin-top:'+(has?14:0)+'px">'+esc(bv.w)+'</p><div class="row" style="margin-top:14px">'+
+    (sd?btn('Enter '+mName(sd).split(' ')[0]+'\u2019s statement','stmt',sd,'pri sm','plus'):'')+btn('Open the budget check','go','08.3','sm')+'</div>';
+  return h+'</div></div>';}
+function homeWait(){
+  var a=sorted('waiting').filter(function(w){return !w.done;});
+  return '<div class="card"><div class="cardhd"><h3>Waiting on</h3>'+(a.length?'<span class="sub">'+plural(a.length,'request')+'</span>':'')+btn('Add','new','waiting','sm pri','plus')+'</div><div class="cardbd'+(a.length?' flush':'')+'">'+
+    (a.length?listRows('waiting',a.slice(0,4))+(a.length>4?'<div class="attnmore">'+(a.length-4)+' more on the Waiting on page</div>':''):
+      emptyBox('inbox','Nothing you are waiting on','Sent a request to your CCS, your FMCS or the DDA? Add it with a day to check back, and Home reminds you.','',true))+'</div></div>';}
+function homePages(){
+  var ph=db.meta.phase,all=[['05.4','Who to call','team'],['15.2','My emergency plan','bell'],['04.4','My page','heart'],['12.1','This month','cal']].concat(trkList()),hid=TRK.length-trkList().length;
+  return '<div class="qlinks">'+all.map(function(x){return '<button type="button" class="ql" data-a="go" data-x="'+x[0]+'">'+ico(x[2])+'<span>'+esc(x[1])+'</span></button>';}).join('')+'</div>'+
+    '<div class="row phline">'+(ph?btn('Phase '+ph+': '+PHASES[ph].t,'go','t'+PHASES[ph].tab,'sm','road'):btn('Mark where you are on the journey','go','02.3','sm','road'))+
+    ((hid||db.meta.allTrack)?btn(db.meta.allTrack?'Only what I need now':'Show '+hid+' more pages','alltrk',null,'sm ghost'):'')+
+    '<span class="mutedp">'+(hid?'Pages for later phases are tucked away until you reach them.':'')+'</span></div>';}
+
+/* ---------- backups that are hard to skip, and moving to another device ---------- */
+function entryCount(){var n=0,k;for(k in db.f)if(String(db.f[k]||'').trim())n++;for(k in db.l)n+=db.l[k].length;return n;}
+function bkDue(){if(MEMONLY||db.meta.sample||!hasData())return false;var now=Date.now(),last=db.meta.backupAt||0;
+  if(last)return now-last>30*864e5;
+  return entryCount()>=8&&now-(db.meta.made||now)>2*864e5;}
+function bkWords(){var last=db.meta.backupAt;return last?'It has been '+Math.floor((Date.now()-last)/864e5)+' days since your last backup.':'Your entries are on this device only, and there is no backup yet.';}
+function bkCard(){return '<div class="card pad bkcard homen"><span class="bkic">'+ico('down')+'</span><div class="bkm"><b>'+esc(bkWords())+'</b>'+
+  '<span>If this browser is cleared or the device is lost, the medication list, the emergency plan and everything else go with it. One file keeps them safe.</span></div>'+
+  '<div class="bka">'+btn('Save a backup file','backup',null,'pri','down')+btn('Use it on another device','move',null,'sm')+'</div></div>';}
+function bkAsk(){
+  if(!bkDue()||(db.meta.nag&&Date.now()-db.meta.nag<7*864e5))return;
+  if($('sheet').classList.contains('open')||$('askw').classList.contains('open')||document.body.classList.contains('printing'))return;
+  openSheet('Save a backup','It takes one tap',
+    '<p class="bp"><b>'+esc(bkWords())+'</b></p><p class="bp">Everything you type stays in this browser and nowhere else. That keeps it private. It also means a cleared browser or a lost phone takes the medication list, the emergency plan and your records with it.</p>'+
+    '<p class="bp">A backup is one file. Keep it somewhere private, like your own email or a drive only you use.</p>',
+    btn('Remind me in a week','bklater',null,'ghost')+'<span class="grow"></span>'+btn('Save a backup file','backup',null,'pri','down'));}
+ACT.bklater=function(){db.meta.nag=Date.now();save();closeSheet();};
+function backupText(){return JSON.stringify({app:'in-the-drivers-seat',v:1,saved:new Date().toISOString(),data:db});}
+function canShareFile(){try{return !INFRAME&&!!navigator.canShare&&typeof File==='function'&&navigator.canShare({files:[new File(['x'],'x.txt',{type:'text/plain'})]});}catch(e){return false;}}
+ACT.move=function(){
+  openSheet('Use it on another device','Move your entries in three steps',
+    '<ol class="incol">'+[['Save a backup file on the device that has your entries.','It holds everything you have typed.'],
+      ['Send the file to the other device.','Share it to yourself or email it to yourself. Keep it private: it has your family\u2019s details in it.'],
+      ['On the other device, open this companion, go to Settings, and choose Restore from a backup.','Pick the file you sent.']].map(function(s,i){
+        return '<li><i>'+(i+1)+'</i><div><b>'+esc(s[0])+'</b><span>'+esc(s[1])+'</span></div></li>';}).join('')+'</ol>'+
+    '<div class="note warn" style="margin-top:14px"><b>Two devices do not stay in step</b><span>Pick one device to type on. To catch the other one up, move a fresh backup over. Restoring replaces what is on that device.</span></div>',
+    btn('Restore here','moverestore',null,'ghost','up')+'<span class="grow"></span>'+(canShareFile()?btn('Send the backup','bkshare',null,'','send'):'')+btn('Save a backup file','backup',null,'pri','down'));};
+ACT.moverestore=function(){closeSheet();go('setup');setTimeout(function(){var e=$('rfile');if(e)e.click();},80);};
+ACT.bkshare=function(){
+  try{var f=new File([backupText()],'in-the-drivers-seat-backup-'+todayISO()+'.txt',{type:'text/plain'});
+    if(navigator.canShare&&navigator.canShare({files:[f]})){navigator.share({files:[f],title:'In the Driver\u2019s Seat backup'}).then(function(){
+      db.meta.backupAt=Date.now();db.meta.nag=0;save();closeSheet();repaint();toast('Backup sent. Restore it on the other device in Settings.');},function(){});return;}}catch(e){}
+  ACT.backup();};
+
+/* ---------- larger text; a daily hours log only for a family that wants one ---------- */
+ACT.big=function(){db.meta.big=db.meta.big?0:1;save();applyTheme();repaint();toast(db.meta.big?'Larger text is on':'Standard text');};
+ACT.daily=function(el){db.meta.daily=el.getAttribute('data-x')==='1';save();repaint();
+  toast(db.meta.daily?'Daily log is on. Log a shift from the + button.':'Daily log is off. What you logged is kept.');};
+W.hoursmode=function(){
+  var rel=db.l.staff.some(function(s){return s.rel;}),h='';
+  if(db.meta.daily)return W.weekcheck()+listCard('hours',{})+
+    '<div class="note bn"><b>Approve only what happened</b><span>This log is your own record next to the EVV system\u2019s. It helps when a correction is needed, and it is what runs the 40-hour check for a relative on staff.</span></div>'+
+    '<div class="card pad modec"><div class="mono-eb">You keep a daily log</div><p class="mutedp" style="margin:8px 0 12px">You are writing each shift here as well as in your FMCS system. If that is more than you need, the monthly statement check does the money side without it.</p>'+btn('Stop the daily log','daily','0','sm')+'</div>';
+  h+='<div class="card pad modec"><div class="mono-eb">You do not enter hours twice</div><p class="bp" style="margin:8px 0 0">Your staff clock in and out in the FMCS system, and you approve their time there. This companion checks the monthly statement instead: two numbers, once a month.</p>'+
+    '<div class="row" style="margin-top:14px">'+btn('Open the monthly budget check','go','08.3','pri sm')+btn(scrTitle('10.1'),'go','10.1','sm')+'</div></div>'+W.paynext({far:1});
+  h+='<div class="note bn'+(rel?' warn':'')+'"><b>'+(rel?'A relative is on your staff':'When a daily log is worth keeping')+'</b><span>A relative, legally responsible person or guardian cannot be paid for more than 40 hours a week. The check for that needs each shift written down. Keep a daily log if someone in your family works close to 40 hours, or if you want your own record for corrections.'+stampFor('40 hours')+'</span></div>'+
+    '<div class="row" style="margin:14px 0 22px">'+btn('Keep my own daily log too','daily','1','sm','plus')+'</div>';
+  var hr=sorted('hours');
+  if(hr.length)h+='<div class="card lcard" id="list-hours"><div class="cardhd"><h3>Hours on file</h3><span class="sub">'+hr.length+'</span></div><div class="cardbd flush">'+listRows('hours',hr.slice(0,LV.hours||25))+
+    (hr.length>(LV.hours||25)?'<div class="lmore"><button type="button" class="btn sm" data-a="more" data-x="hours">Show more</button></div>':'')+'</div></div>';
+  return h;};
+
+/* ---------- the monthly FMCS statement ---------- */
+W.fmscheck=function(){
+  var m=prevMonth(),st=stmtFor(m),bv=budgetVerdict();
+  var h='<div class="card stmc"><div class="cardhd"><h3>'+esc(mName(m))+'\u2019s statement</h3>'+(st?'<span class="pill ok">Entered</span>':'<span class="pill warn">Not entered yet</span>')+'</div><div class="cardbd">';
+  if(!db.l.services.length)return h+'<p class="mutedp">Add your services on '+tx('{08.4}')+' first. After that, this check takes two numbers a month.</p></div></div>';
+  h+='<p class="mutedp" style="margin-bottom:12px">Your FMCS provider sends a statement each month. Copy what was spent, and the hours used for each service. That is the whole job; there is no daily log to keep.</p>';
+  if(st)h+='<div class="kv"><span>Spent in '+esc(mName(m))+'</span><b>'+money(st.spent)+(num(st.bud)?' of '+money(st.bud)+' budgeted':'')+'</b></div>';
+  h+='<div class="kv"><span>How the plan year is going</span><b><span class="pill '+bv.k+'">'+esc(bv.t)+'</span></b></div><p class="mutedp" style="margin-top:6px">'+esc(bv.w)+'</p>'+
+    '<div class="row" style="margin-top:14px">'+btn(st?'Change '+mName(m):'Enter '+mName(m).split(' ')[0]+'\u2019s statement','stmt',m,'pri sm','plus')+btn('A different month','stmt',todayISO().slice(0,7),'sm')+'</div>';
+  return h+'</div></div>';};
+function stmtForm(m){
+  var st=db.l.spend.filter(function(r){return r.month===m;})[0]||{},sv=db.l.services.filter(function(s){return num(s.hrs);}),p=planYear(),tot=budgetTotal();
+  var bud=st.bud||(p&&tot?String(Math.round(tot/monthsIn(p).length)):'');
+  SH={key:'_stmt',id:m};
+  openSheet('The FMCS statement','Two numbers, then hours by service',
+    '<div class="field"><label for="st_m">Month</label><input id="st_m" type="month" placeholder="YYYY-MM" pattern="\\d{4}-\\d{2}" value="'+esc(m)+'" autocomplete="off"></div>'+
+    '<div class="field"><label for="st_s">Spent this month</label><input id="st_s" type="text" inputmode="decimal" value="'+esc(st.spent==null?'':st.spent)+'" autocomplete="off"><div class="hint">The total paid out for the month, from the statement.</div></div>'+
+    '<div class="field"><label for="st_b">Budgeted for the month <span class="opt">optional</span></label><input id="st_b" type="text" inputmode="decimal" value="'+esc(bud)+'" autocomplete="off"><div class="hint">Starts as one month\u2019s share of your approved budget.</div></div>'+
+    (sv.length?'<div class="mono-eb" style="margin:18px 0 8px">Hours used, by service</div>'+sv.map(function(s,i){
+      return '<div class="field"><label for="st_h'+i+'">'+esc(s.name)+' <span class="opt">'+hrs(s.hrs)+' authorized</span></label><input id="st_h'+i+'" type="text" inputmode="decimal" value="'+esc(monthHours(m,s.name))+'" autocomplete="off"></div>';}).join(''):'')+
+    '<div class="field"><label for="st_n">Notes <span class="opt">optional</span></label><input id="st_n" type="text" value="'+esc(st.notes||'')+'" autocomplete="off"></div><div class="note crit" id="recerr" hidden></div>',
+    '<span class="grow"></span>'+btn('Cancel','closesheet',null,'ghost')+btn('Save','stmtsave',null,'pri'));}
+ACT.stmt=function(el){stmtForm(el.getAttribute('data-x')||prevMonth());};
+ACT.stmtsave=function(){
+  var m=String($('st_m').value||'').trim(),sp=String($('st_s').value||'').trim(),err=$('recerr');
+  function bad(x){err.textContent=x;err.hidden=false;}
+  if(!/^\d{4}-(0[1-9]|1[0-2])$/.test(m))return bad('Write the month as year and month, like 2027-01.');
+  if(sp===''||isNaN(parseFloat(sp.replace(/[$,\s]/g,''))))return bad('Enter what was spent, from the statement. A zero is fine.');
+  var r=db.l.spend.filter(function(x){return x.month===m;})[0],b=String($('st_b').value||'').trim();
+  if(!r){r={id:uid(),month:m,bud:'',spent:'',notes:''};db.l.spend.push(r);}
+  r.spent=String(num(sp));if(b)r.bud=String(num(b));r.notes=String($('st_n').value||'').trim();
+  db.l.services.filter(function(s){return num(s.hrs);}).forEach(function(s,i){var e=$('st_h'+i);if(!e)return;var v=String(e.value||'').trim();if(v==='')return;
+    var ex=db.l.hours.filter(function(h){return h.whole&&h.date===m+'-01'&&h.svc===s.name;})[0];
+    if(ex)ex.hours=String(num(v));else db.l.hours.push({id:uid(),date:m+'-01',staff:'',svc:s.name,start:'',end:'',hours:String(num(v)),whole:true,ok:true,note:'From the FMCS statement'});});
+  save();closeSheet();repaint();toast(mName(m)+' entered');};
+
+/* ---------- one log ---------- */
+var LOGV={k:''},NOTEK=['Note','New term','Reminder'];
+function logRows(kind){return sorted('log').filter(function(r){
+  return kind==='__bring'?!!r.bring:kind==='Note'?NOTEK.indexOf(r.kind)>-1:(!kind||r.kind===kind);});}
+W.mylog=function(o){
+  var fixed=!!(o&&('kind' in o)),kind=fixed?(o.kind||'Note'):LOGV.k,rows=logRows(kind),n=rows.length,show=LV.log||25;
+  var segs=fixed?'':'<div class="segs logsegs" role="group" aria-label="Show">'+[['','Everything'],['Weekly check-in','Check-ins'],['Conversation','Conversations'],['Note','Notes'],['__bring','To bring up']].map(function(x){
+    return '<button type="button" class="'+(LOGV.k===x[0]?'on':'')+'" aria-pressed="'+(LOGV.k===x[0])+'" data-a="logv" data-x="'+x[0]+'">'+x[1]+'</button>';}).join('')+'</div>';
+  return segs+(fixed?'':'<div class="row logacts">'+btn('Add to my log','new','log','pri sm','plus')+btn('This week\u2019s check-in','checkin',null,'sm','chk')+'</div>')+
+    '<div class="card lcard" id="list-log"><div class="cardhd"><h3>'+(fixed?esc(kind==='Note'?'Notes':kind+'s'):'My log')+'</h3>'+(n?'<span class="sub">'+n+'</span>':'')+(fixed?btn('Add','new','log','sm pri','plus'):'')+'</div><div class="cardbd flush">'+
+    (n?listRows('log',rows.slice(0,show))+(n>show?'<div class="lmore"><button type="button" class="btn sm" data-a="more" data-x="log">Show '+Math.min(50,n-show)+' more</button></div>':''):
+      emptyBox('edit',kind&&db.l.log.length?'Nothing of that kind yet':LISTS.log.empty[0],LISTS.log.empty[1],'',true))+'</div></div>';};
+ACT.logv=function(el){LOGV.k=el.getAttribute('data-x');repaint();};
+ACT.checkin=function(){recForm('log','',{kind:'Weekly check-in'});};
+
+/* ---------- waiting on ---------- */
+W.waitsum=function(){var a=db.l.waiting.filter(function(w){return !w.done;}),late=a.filter(function(w){return okISO(w.follow)&&daysTo(w.follow)<0;}).length,
+    soon=a.filter(function(w){var n=daysTo(w.follow);return n!==null&&n>=0&&n<=7;}).length;
+  return '<div class="tiles" style="margin-bottom:18px">'+tile('Open',String(a.length),a.length?(a.length===1?'request':'requests')+' not answered yet':'nothing open','')+
+    tile('Check back now',String(late),late?'the day has passed':'none past their day',late?'crt':'')+tile('This week',String(soon),'to check back on','')+'</div>';};
+
+/* ---------- incidents: what to do first ---------- */
+var DDA_RO=[['Central Maryland','877-874-2494','Anne Arundel, Baltimore City, Baltimore County, Harford, Howard'],
+  ['Eastern Shore','888-219-0478','Caroline, Cecil, Dorchester, Kent, Queen Anne\u2019s, Somerset, Talbot, Wicomico, Worcester'],
+  ['Southern Maryland','888-207-2479','Calvert, Charles, Montgomery, Prince George\u2019s, St. Mary\u2019s'],
+  ['Western Maryland','888-791-0193','Allegany, Carroll, Frederick, Garrett, Washington']];
+var INC_SRC='the DDA\u2019s Self-Directed Services training on incidents (Module 14, updated October 2025), its training on the Policy on Reportable Incidents and Investigations, the DDA\u2019s regional office pages, and the Maryland Department of Human Services';
+function telLink(n){var d=String(n||'').replace(/[^\d+]/g,'');return d.length>=3?'<a class="tel" href="tel:'+d+'">'+esc(n)+'</a>':'';}
+function incSteps(){
+  var ccs=fv('11.3.ccs')||fv('05.1.ccsph'),ccsn=fv('05.1.ccs'),ro=fv('11.3.dda');
+  return [['If anyone is in danger or needs medical help, call 911.','Everything else waits until the person is safe.','911',''],
+    ['Call your CCS.','The same day if you can, and no later than the next working day. Your CCS enters the report in the state\u2019s system.',ccs,ccsn],
+    ['If your CCS is part of what happened, or cannot be reached, call your DDA Regional Office.','The four toll-free numbers are listed under these steps.',ro,''],
+    ['If you suspect abuse or neglect, also call Maryland\u2019s protective services line.','Open 24 hours, for children and adults.','1-800-917-7383',''],
+    ['Then write it down here, the same day.','A record here is your own. It does not report anything.','','']];}
+W.increport=function(){
+  return '<div class="card incs"><div class="cardhd"><h3>First, in this order</h3><span class="pill crit">Before you write anything</span></div><div class="cardbd"><ol class="incol">'+incSteps().map(function(s,i){
+      var call=telLink(s[2]);
+      return '<li><i>'+(i+1)+'</i><div><b>'+esc(s[0])+'</b><span>'+esc(s[1])+'</span>'+(call?'<span class="incall">'+(s[3]?esc(s[3])+' \u00b7 ':'')+call+'</span>':(i===1?'<span class="incall mutedp">Add your CCS\u2019s direct number on '+tx('{11.3}')+'.</span>':''))+'</div></li>';}).join('')+'</ol>'+
+    '<details class="ros"><summary>DDA Regional Office numbers</summary><dl class="dl">'+DDA_RO.map(function(r){return '<dt>'+esc(r[0])+'</dt><dd>'+telLink(r[1])+'<span class="mutedp"> '+esc(r[2])+'</span></dd>';}).join('')+'</dl></details>'+
+    '<p class="fine rev">Checked on '+fmtD(RULES.checked)+' against '+INC_SRC+'.'+(rulesStale()?' The fiscal year has turned over since.':'')+' Your CCS can tell you what counts as reportable; when in doubt, call.</p></div></div>';};
+
+/* ---------- a page for the person all of this is about ---------- */
+var MYDAYS=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'];
+function myHelpers(){var out=[],b=brand();
+  db.l.staff.forEach(function(s){out.push([s.name,s.backup?'steps in when someone is out':'supports me'+(s.role?' ('+s.role+')':'')]);});
+  if(fv('05.1.ccs'))out.push([fv('05.1.ccs'),'my CCS: helps me with my plan']);
+  var sb=fv('05.1.sb')||(b?(b.by||b.n):'');if(sb)out.push([sb,'my Support Broker: helps me manage my staff and my budget']);
+  return out;}
+W.mypage=function(){
+  var nm=who()||'Me',goals=db.l.goals,help=myHelpers(),today=DOW[new Date().getDay()],ec=db.l.econtacts[0];
+  var h='<div class="mypg"><div class="card pad myhi"><div class="mybig">'+esc(nm)+'</div><p class="myline">This is my plan. I am in the driver\u2019s seat.</p>'+
+    (fv('04.3.love')?'<p class="myline"><b>What I love:</b> '+esc(fv('04.3.love'))+'</p>':'')+(fv('04.3.hope')?'<p class="myline"><b>My hopes:</b> '+esc(fv('04.3.hope'))+'</p>':'')+'</div>';
+  h+='<h3 class="myh">What I want</h3><div class="card pad">'+(goals.length?'<ul class="mylist">'+goals.map(function(g){return '<li>'+esc(g.text)+'</li>';}).join('')+'</ul>':
+    '<p class="myline mutedp">My goals show here once they are written on '+tx('{07.2}')+'.</p>')+'</div>';
+  h+='<h3 class="myh">My week</h3><div class="card myweek">'+MYDAYS.map(function(d){var a=d.slice(0,3).toLowerCase(),k='04.4.'+a,w=fv('12.2.'+a+'.w');
+    return '<div class="myday'+(d===today?' now':'')+'"><label for="'+fid(k)+'">'+d+(d===today?' <i>today</i>':'')+'</label><input data-f="'+k+'" id="'+fid(k)+'" value="'+esc(fv(k))+'" placeholder="What I do" autocomplete="off">'+
+      (w?'<span class="mywith">With: '+esc(w)+'</span>':'')+'</div>';}).join('')+'</div>';
+  h+='<h3 class="myh">Who helps me</h3><div class="card pad">'+(help.length?'<ul class="mylist who">'+help.map(function(x){return '<li><b>'+esc(x[0])+'</b> '+esc(x[1])+'</li>';}).join('')+'</ul>':
+    '<p class="myline mutedp">The people who help me show here once they are on '+tx('{05.2}')+' and '+tx('{05.1}')+'.</p>')+'</div>';
+  h+='<h3 class="myh">If I need help</h3><div class="card pad"><p class="myline">'+(ec?'I can call <b>'+esc(ec.name)+'</b>'+(ec.phone?' at '+telLink(ec.phone):'')+'. ':'')+'In an emergency, I call '+telLink('911')+'.</p></div>';
+  return h+'<div class="row noprint" style="margin-top:22px">'+btn(db.meta.big?'Standard text':'Larger text','big',null,'sm')+btn('Print my page','print','04.4','sm','print')+'</div></div>';};
+
+/* ---------- the Library: the reading, kept out of the way until it is wanted ---------- */
+var LIBQ='';
+function libOut(){var q=LIBQ.trim().toLowerCase();if(!q)return '';
+  var hits=[];LIBSEQ.forEach(function(r){var t0=[r].concat(ABSORB[r]||[]).map(function(x){return pageText(PG[x]);}).join(' \u2022 '),i=t0.toLowerCase().indexOf(q);
+    if(i>-1)hits.push({id:r,sn:t0.slice(Math.max(0,i-50),i+100)});});
+  var gl=GLOSS.filter(function(r){return (r[0]+' '+r[1]).toLowerCase().indexOf(q)>-1;}).slice(0,4),sv=[];
+  DDA.forEach(function(g){g.items.forEach(function(i){if((i[0]+' '+i[1]).toLowerCase().indexOf(q)>-1)sv.push(i);});});
+  if(!hits.length&&!gl.length&&!sv.length)return '<p class="mutedp" style="margin-top:12px">Nothing in the library mentions that. The search box in the menu also looks through your own pages.</p>';
+  return (gl.length?'<dl class="bkv gloss" style="margin-top:14px">'+gl.map(function(r){return '<div class="kvr"><dt>'+esc(r[0])+'</dt><dd>'+tx(r[1])+stampFor(r[1])+'</dd></div>';}).join('')+'</dl>':'')+
+    (sv.length?'<div class="card" style="margin-top:12px">'+sv.slice(0,4).map(svcRow).join('')+'</div>':'')+
+    (hits.length?'<div class="card pglist" style="margin-top:12px">'+hits.slice(0,12).map(function(x){
+      return '<button type="button" class="pgrow" data-a="go" data-x="'+x.id+'"><span class="pgm"><b>'+esc(scrTitle(x.id))+'</b><span>\u2026'+esc(x.sn)+'\u2026</span></span>'+ico('next')+'</button>';}).join('')+'</div>':'');}
+document.addEventListener('input',function(e){if(e.target&&e.target.id==='libq'){LIBQ=e.target.value;var o=$('libout');if(o)o.innerHTML=libOut();}});
+function vLib(){
+  var h=hd('Read & look up','The Library','The reading from the planner, kept out of your way until you want it. Search it, or browse by part.');
+  h+='<div class="card pad gfc"><label class="mono-eb" for="libq">Search the library</label><input id="libq" type="search" placeholder="A word, a rule, a service" autocomplete="off" value="'+esc(LIBQ)+'"><div id="libout">'+libOut()+'</div></div>';
+  h+='<div class="row libtop">'+btn(scrTitle('03.1'),'go','03.1','sm','find')+btn(scrTitle('03.3'),'go','03.3','sm','doc')+btn(scrTitle('12.8'),'go','12.8','sm','send')+btn(scrTitle('16.2'),'go','16.2','sm','bell')+'</div>';
+  BOOK.forEach(function(t){if(t.n==='00')return;var rd=readPages(t);if(!rd.length)return;
+    h+='<div class="kgrp"><div class="khd"><span class="kbadge k-know">'+(t.ph?'Phase '+t.ph:'Read')+'</span><span>'+esc(t.t)+'</span></div><div class="card pglist">'+rd.map(pgRow).join('')+'</div></div>';});
+  h+='<div class="kgrp"><div class="khd"><span class="kbadge k-do">Do</span><span>Getting started</span></div><div class="card pglist">'+STARTERS.map(function(id){return pgRow(PG[id]);}).join('')+'</div></div>';
+  return h+'<p class="fine rev">'+esc(rulesLine())+'</p>';}
 
 </script>
 <script>
@@ -3227,33 +3610,32 @@ ACT.copyit=function(){var e=$('cpy');if(e)copyText(e.value);};
    --------------------------------------------------------------------- */
 var SUM={m:'',inc:false};
 function sumData(m){
-  var from=m+'-01',to=m+'-31',tot=budgetTotal(),sp=spentSoFar(),el=elapsed(),t=todayISO(),rec=db.l.months.filter(function(x){return x.month===m;})[0]||{};
+  var from=m+'-01',to=m+'-31',tot=budgetTotal(),sp=spentSoFar(),el=elapsed(),t=todayISO();
   var S=[],cur=m===t.slice(0,7);
   var bud=[];
   if(tot&&el!==null&&cur){bud.push(['Approved for the plan year',money(tot)],['Planned to use by now',money(tot*el)],['Actually used'+(sp.est&&sp.any?' (estimated from hours)':''),sp.any?money(sp.v):'Not logged'],
     ['Plan year gone',Math.round(el*100)+'%']);}
   var sr=db.l.spend.filter(function(r){return r.month===m;})[0];
   if(sr)bud.push(['This month, budgeted',money(sr.bud)],['This month, spent',money(sr.spent)]);
-  var ex=rec.explain||fv('08.3.read.'+m);if(ex)bud.push(['What explains the difference',ex]);
+  var ex=fv('08.3.read.'+m);if(ex)bud.push(['What explains the difference',ex]);
   if(bud.length)S.push({t:'The budget read',kv:bud});
   var hr=db.l.services.map(function(s){var u=hoursIn(from,to,s.name);return [s.name,hrs(u)+(num(s.hrs)?' of '+hrs(s.hrs)+' authorized':'')+' hours'];}).filter(function(r,i){return num(db.l.services[i].hrs)||hoursIn(from,to,db.l.services[i].name);});
   if(hr.length)S.push({t:'Hours this month',kv:hr});
   var cr=expiring(90).map(function(e){return [e.who+', '+e.what,e.n<0?'Expired '+fmtD(e.date):'Expires '+fmtD(e.date)];});
   S.push({t:'Credentials expiring in 90 days',kv:cr,none:'None. Every date on file is more than 90 days out.'});
-  var wk=[];db.l.checkins.filter(function(c){return okISO(c.week)&&c.week>=addDays(from,-6)&&c.week<=to;}).sort(function(a,b){return a.week<b.week?-1:1;}).forEach(function(c){
-    var bits=[c.well?'Went well: '+c.well:'',c.hard?'Needs attention: '+c.hard:'',c.bring?'To bring up: '+c.bring:''].filter(Boolean).join(' ');
-    if(bits)wk.push(['Week of '+fmtDs(c.week),bits]);});
-  [1,2,3,4].forEach(function(i){if(rec['w'+i])wk.push(['Week '+i,rec['w'+i]]);});
-  if(wk.length)S.push({t:'The four weeks',kv:wk});
+  var wk=db.l.log.filter(function(c){return c.kind==='Weekly check-in'&&okISO(c.date)&&c.date>=addDays(from,-6)&&c.date<=to;}).sort(function(a,b){return a.date<b.date?-1:1;}).map(function(c){return ['Week of '+fmtDs(weekStart(c.date)),c.text];});
+  if(wk.length)S.push({t:'The weeks',kv:wk});
   var prep=db.l.preps.filter(function(p){return mKey(p.date)===m;}).sort(function(a,b){return a.date<b.date?1:-1;})[0];
   if(prep){var pk=[];if(prep.well)pk.push(['What went well',prep.well]);if(prep.not)pk.push(['What didn\u2019t go well',prep.not]);
     if(prep.q)pk.push(['Questions & decisions',prep.q]);if(prep.comp)pk.push(['Compliance / paperwork',prep.comp]);
     if(pk.length)S.push({t:'Meeting prep for '+fmtD(prep.date),kv:pk});}
   var qs=db.l.questions.filter(function(q){return !q.done;}).map(function(q){return q.text+(q.to&&q.to!=='Support Broker'?' (for '+q.to+')':'');});
-  if(rec.raise)qs.unshift(rec.raise);
+  db.l.log.filter(function(c){return c.bring;}).forEach(function(c){qs.unshift(c.text);});
   S.push({t:'To raise at the meeting',li:qs,none:'No questions saved yet.'});
   var ac=db.l.actions.filter(function(a){return !a.done;}).map(function(a){return a.text+(a.owner?', '+a.owner:'')+(a.due?', due '+fmtD(a.due):'');});
   if(ac.length)S.push({t:'Open action items',li:ac});
+  var wt=sorted('waiting').filter(function(w){return !w.done;}).map(function(w){return w.what+((w.who||w.to)?', sent to '+(w.who||w.to):'')+(w.sent?' on '+fmtD(w.sent):'')+(w.follow?', check back '+fmtD(w.follow):'');});
+  if(wt.length)S.push({t:'Waiting on',li:wt});
   var inc=db.l.incidents.filter(function(i){return String(i.when||'').slice(0,7)===m;});
   if(inc.length)S.push({t:'Incidents this month',li:SUM.inc?inc.map(function(i){return fmtD(String(i.when).slice(0,10))+(i.type?', '+i.type:'')+': '+(i.what||'')+(i.rep?' Reported: '+i.rep:'');}):
     [plural(inc.length,'incident record')+' this month ('+inc.map(function(i){return i.type||'type not set';}).join(', ')+'). Details are left out of this summary.']});
@@ -3281,7 +3663,7 @@ function vSummary(){
   var h=hd('Bring to Support Broker meeting','Monthly summary','One page for your monthly meeting: the budget read, hours, credentials, the weeks, and your questions. Nothing is sent from here. You print it, copy it, or email it yourself.',
     '<select class="hdsel" id="summ" aria-label="Month">'+ms.map(function(x){return '<option value="'+x+'"'+(x===SUM.m?' selected':'')+'>'+esc(mName(x))+'</option>';}).join('')+'</select>'+
     btn('Print','print','summary','pri','print')+btn('Copy as text','sumcopy',null,'','doc'));
-  if(!hasData())return h+'<div class="card">'+emptyBox('send','Nothing to summarize yet','As you fill in your budget, staff, check-ins and questions, this page pulls them together for your Support Broker.',btn('Start with My Person','go','04.1','pri'))+'</div>';
+  if(!hasData())return h+'<div class="card">'+emptyBox('send','Nothing to summarize yet','As you fill in your budget, staff, log and questions, this page pulls them together for your Support Broker.',btn('Start with My Person','go','04.1','pri'))+'</div>';
   h+='<div class="stack sumstack">'+sumBody(SUM.m)+'</div>';
   h+='<div class="card pad" style="margin-top:22px"><div class="mono-eb">Send it yourself</div><p class="mutedp" style="margin:8px 0 14px">Email opens your own mail app with the summary written in. Check it, then press send there. '+
     (em?'Your Support Broker\u2019s address on file: <b>'+esc(em)+'</b>.':'Add your Support Broker\u2019s email on '+tx('{05.1}')+' to fill in the address.')+'</p><div class="row">'+
@@ -3298,7 +3680,7 @@ ACT.sumcopy=function(){var t=sumText(SUM.m);
    Printing: every page in the planner's layout, filled in or blank.
    --------------------------------------------------------------------- */
 var PRN={scope:'',blank:false};
-var PRINTCSS=".pwrap{padding:18px 12px}\n.pp{--pa:var(--bpa,#8C2D5A);--pb:var(--bpb,#E85D3A);--pink:#2B0D15;--pmut:#735A66;--pline:#DCCFC6;--ptint:#FBF1EB;\n  width:min(8.5in,100%);min-height:11in;margin:0 auto 18px;background:#fff;color:var(--pink);padding:.55in .62in .85in;position:relative;\n  box-shadow:0 10px 30px -12px rgba(43,13,21,.45);font-family:'DM Sans','Segoe UI',system-ui,sans-serif;font-size:10.5pt;line-height:1.5;box-sizing:border-box;overflow:hidden}\n.pp *{box-sizing:border-box}\n.pp .pph{display:flex;gap:14px;align-items:center;font-family:'DM Mono',ui-monospace,monospace;font-size:7.5pt;letter-spacing:.18em;text-transform:uppercase;color:var(--pmut);border-bottom:2px solid var(--pa);padding-bottom:7px;margin-bottom:16px}\n.pp .pph span:first-child{color:var(--pa)}\n.pp .pph b{margin-left:auto;font-weight:500;color:#fff;background:linear-gradient(100deg,var(--pa),var(--pb));padding:3px 9px;border-radius:99px;letter-spacing:.08em}\n.pp h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:27pt;line-height:1.02;letter-spacing:-.01em;margin:0 0 6px;color:var(--pa)}\n.pp h1.big{font-size:44pt;margin-top:1.4in}\n.pp .pps{color:var(--pmut);font-size:10.5pt;margin:0 0 10px;max-width:5.6in}\n.pp .ppm{display:flex;gap:6px 14px;flex-wrap:wrap;font-family:'DM Mono',ui-monospace,monospace;font-size:7pt;letter-spacing:.14em;text-transform:uppercase;color:var(--pb);margin:0 0 10px}\n.pp .ppb{display:flex;flex-direction:column;gap:9px;margin-top:8px}\n.pp .ppf{position:absolute;left:.62in;right:.62in;bottom:.38in;display:flex;justify-content:space-between;gap:12px;font-family:'DM Mono',ui-monospace,monospace;font-size:7pt;letter-spacing:.14em;text-transform:uppercase;color:var(--pmut);border-top:1px solid var(--pline);padding-top:6px}\n.pp .bp{font-size:10.5pt;line-height:1.5;margin:0;max-width:none;color:var(--pink)}\n.pp .bh{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:15pt;line-height:1.1;margin:8px 0 0;color:var(--pink)}\n.pp .note{background:var(--ptint);border:0;border-left:3px solid var(--pb);border-radius:6px;padding:8px 11px;font-size:9.5pt;color:var(--pink);display:block;line-height:1.45}\n.pp .note b{display:block;font-family:'DM Mono',ui-monospace,monospace;font-weight:500;font-size:7pt;letter-spacing:.16em;text-transform:uppercase;color:var(--pb);margin-bottom:2px}\n.pp .bsteps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}\n.pp .bsteps li{display:flex;gap:9px;align-items:flex-start;font-size:10pt;line-height:1.45}\n.pp .bsteps li>i{flex:none;width:19px;height:19px;border-radius:50%;background:var(--pa);color:#fff;display:grid;place-items:center;font-style:normal;font-weight:700;font-size:9pt}\n.pp .bsteps li span{color:var(--pmut)}\n.pp .bticks,.pp .bul,.pp .pck{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:4px}\n.pp .bticks li,.pp .bul li{position:relative;padding-left:16px;font-size:10pt;line-height:1.45}\n.pp .bticks li::before{content:\"\\2713\";position:absolute;left:0;top:0;color:var(--pa);font-weight:700;background:none;border:0;width:auto;height:auto}\n.pp .bticks li::after{display:none}\n.pp .bticks.no li::before{content:\"\\2717\";color:var(--pb)}\n.pp .bul li::before{content:\"\";position:absolute;left:3px;top:.55em;width:5px;height:5px;border-radius:50%;background:var(--pb)}\n.pp .bkv{display:block;margin:0}\n.pp .kvr{display:grid;grid-template-columns:1.55in 1fr;gap:4px 14px;padding:5px 0;border-bottom:1px solid var(--pline)}\n.pp .bkv.gloss .kvr{grid-template-columns:.95in 1fr}\n.pp .bkv.faq .kvr{grid-template-columns:1fr;gap:1px}\n.pp .kvr dt{font-weight:700;font-size:9.5pt;margin:0}\n.pp .kvr dd{font-size:9.5pt;line-height:1.4;margin:0}\n.pp .grid.g2{display:grid;grid-template-columns:1fr 1fr;gap:12px}\n.pp .card{border:1px solid var(--pline);border-radius:8px;background:#fff;box-shadow:none;padding:9px 11px}\n.pp .mono-eb{font-family:'DM Mono',ui-monospace,monospace;font-size:7pt;letter-spacing:.16em;text-transform:uppercase;color:var(--pb);margin-bottom:6px}\n.pp .tscroll{overflow:visible}\n.pp table{width:100%;border-collapse:collapse;font-size:9pt}\n.pp th{text-align:left;font-family:'DM Mono',ui-monospace,monospace;font-weight:500;font-size:6.8pt;letter-spacing:.14em;text-transform:uppercase;color:var(--pmut);border-bottom:1.5px solid var(--pa);padding:4px 6px;position:static;background:none}\n.pp td{border-bottom:1px solid var(--pline);padding:5px 6px;vertical-align:top;line-height:1.35}\n.pp tr.blank td{height:26px}\n.pp .pid{font-family:'DM Mono',ui-monospace,monospace;font-size:.8em;color:var(--pa);background:none;padding:0;text-decoration:none;font-weight:500}\n.pp .pfs{display:grid;grid-template-columns:1fr 1fr;gap:9px 18px}\n.pp .pf.wide{grid-column:1 / -1}\n.pp .pf label{display:block;font-family:'DM Mono',ui-monospace,monospace;font-size:6.8pt;letter-spacing:.15em;text-transform:uppercase;color:var(--pmut);margin-bottom:2px}\n.pp .pv{font-size:10.5pt;border-bottom:1px solid var(--pline);padding:1px 0 4px;white-space:pre-wrap;overflow-wrap:anywhere;min-height:21px}\n.pp .pl{display:block;height:24px;border-bottom:1px solid var(--pline)}\n.pp .pck li{display:flex;gap:9px;align-items:flex-start;font-size:10pt;line-height:1.4}\n.pp .pck i{flex:none;width:13px;height:13px;border:1.4px solid var(--pa);border-radius:3px;margin-top:2px;position:relative}\n.pp .pck i.on{background:var(--pa)}\n.pp .pck i.on::after{content:\"\";position:absolute;left:3.5px;top:.5px;width:3px;height:7px;border:solid #fff;border-width:0 1.6px 1.6px 0;transform:rotate(42deg)}\n.pp .pmargin{border:1px dashed var(--pb);border-radius:8px;padding:8px 11px}\n.pp .pmargin b{display:block;font-family:'DM Mono',ui-monospace,monospace;font-weight:500;font-size:7pt;letter-spacing:.16em;text-transform:uppercase;color:var(--pb)}\n.pp .pmargin em{display:block;font-family:'Cormorant Garamond',Georgia,serif;font-size:12.5pt;line-height:1.25;margin:2px 0 2px}\n.pp .pask{font-size:9.5pt;margin:0;color:var(--pmut)}\n.pp .pask b{color:var(--pa)}\n.pp .pyr{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}\n.pp .pyr>div{border:1px solid var(--pline);border-radius:8px;min-height:1.25in;padding:6px 8px;display:flex;flex-direction:column;gap:2px;font-size:8.5pt}\n.pp .pyr b{font-family:'DM Mono',ui-monospace,monospace;font-weight:500;font-size:7.5pt;letter-spacing:.16em;color:var(--pa)}\n.pp .fine{font-size:7.5pt;color:var(--pmut);line-height:1.45;margin:0}\n.pp.opener{background:linear-gradient(180deg,var(--ptint),#fff 58%)}\n@page{size:letter;margin:.5in .6in .55in}\n@media print{\n  .pwrap{padding:0}\n  .pp{width:auto;min-height:0;margin:0;padding:0;box-shadow:none;page-break-after:always;break-after:page;overflow:visible;background:#fff}\n  .pp:last-child{page-break-after:auto;break-after:auto}\n  .pp .ppf{position:static;margin-top:16px}\n  .pp h1.big{margin-top:1in}\n  .pp,.pp *{-webkit-print-color-adjust:exact;print-color-adjust:exact}\n  .pp tr,.pp .kvr,.pp .note,.pp .pf,.pp li{break-inside:avoid}\n}\n";
+var PRINTCSS=".pwrap{padding:18px 12px}\n.pp{--pa:var(--bpa,#8C2D5A);--pb:var(--bpb,#E85D3A);--pink:#2B0D15;--pmut:#735A66;--pline:#DCCFC6;--ptint:#FBF1EB;\n  width:min(8.5in,100%);min-height:11in;margin:0 auto 18px;background:#fff;color:var(--pink);padding:.55in .62in .85in;position:relative;\n  box-shadow:0 10px 30px -12px rgba(43,13,21,.45);font-family:'DM Sans','Segoe UI',system-ui,sans-serif;font-size:10.5pt;line-height:1.5;box-sizing:border-box;overflow:hidden}\n.pp *{box-sizing:border-box}\n.pp .pph{display:flex;gap:14px;align-items:center;font-family:'DM Mono',ui-monospace,monospace;font-size:7.5pt;letter-spacing:.18em;text-transform:uppercase;color:var(--pmut);border-bottom:2px solid var(--pa);padding-bottom:7px;margin-bottom:16px}\n.pp .pph span:first-child{color:var(--pa)}\n.pp .pph b{margin-left:auto;font-weight:500;color:#fff;background:linear-gradient(100deg,var(--pa),var(--pb));padding:3px 9px;border-radius:99px;letter-spacing:.08em}\n.pp h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:27pt;line-height:1.02;letter-spacing:-.01em;margin:0 0 6px;color:var(--pa)}\n.pp h1.big{font-size:44pt;margin-top:1.4in}\n.pp .pps{color:var(--pmut);font-size:10.5pt;margin:0 0 10px;max-width:5.6in}\n.pp .ppm{display:flex;gap:6px 14px;flex-wrap:wrap;font-family:'DM Mono',ui-monospace,monospace;font-size:7pt;letter-spacing:.14em;text-transform:uppercase;color:var(--pb);margin:0 0 10px}\n.pp .ppb{display:flex;flex-direction:column;gap:9px;margin-top:8px}\n.pp .ppf{position:absolute;left:.62in;right:.62in;bottom:.38in;display:flex;justify-content:space-between;gap:12px;font-family:'DM Mono',ui-monospace,monospace;font-size:7pt;letter-spacing:.14em;text-transform:uppercase;color:var(--pmut);border-top:1px solid var(--pline);padding-top:6px}\n.pp .bp{font-size:10.5pt;line-height:1.5;margin:0;max-width:none;color:var(--pink)}\n.pp .bh{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:15pt;line-height:1.1;margin:8px 0 0;color:var(--pink)}\n.pp .note{background:var(--ptint);border:0;border-left:3px solid var(--pb);border-radius:6px;padding:8px 11px;font-size:9.5pt;color:var(--pink);display:block;line-height:1.45}\n.pp .note b{display:block;font-family:'DM Mono',ui-monospace,monospace;font-weight:500;font-size:7pt;letter-spacing:.16em;text-transform:uppercase;color:var(--pb);margin-bottom:2px}\n.pp .bsteps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}\n.pp .bsteps li{display:flex;gap:9px;align-items:flex-start;font-size:10pt;line-height:1.45}\n.pp .bsteps li>i{flex:none;width:19px;height:19px;border-radius:50%;background:var(--pa);color:#fff;display:grid;place-items:center;font-style:normal;font-weight:700;font-size:9pt}\n.pp .bsteps li span{color:var(--pmut)}\n.pp .bticks,.pp .bul,.pp .pck{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:4px}\n.pp .bticks li,.pp .bul li{position:relative;padding-left:16px;font-size:10pt;line-height:1.45}\n.pp .bticks li::before{content:\"\\2713\";position:absolute;left:0;top:0;color:var(--pa);font-weight:700;background:none;border:0;width:auto;height:auto}\n.pp .bticks li::after{display:none}\n.pp .bticks.no li::before{content:\"\\2717\";color:var(--pb)}\n.pp .bul li::before{content:\"\";position:absolute;left:3px;top:.55em;width:5px;height:5px;border-radius:50%;background:var(--pb)}\n.pp .bkv{display:block;margin:0}\n.pp .kvr{display:grid;grid-template-columns:1.55in 1fr;gap:4px 14px;padding:5px 0;border-bottom:1px solid var(--pline)}\n.pp .bkv.gloss .kvr{grid-template-columns:.95in 1fr}\n.pp .bkv.faq .kvr{grid-template-columns:1fr;gap:1px}\n.pp .kvr dt{font-weight:700;font-size:9.5pt;margin:0}\n.pp .kvr dd{font-size:9.5pt;line-height:1.4;margin:0}\n.pp .grid.g2{display:grid;grid-template-columns:1fr 1fr;gap:12px}\n.pp .card{border:1px solid var(--pline);border-radius:8px;background:#fff;box-shadow:none;padding:9px 11px}\n.pp .mono-eb{font-family:'DM Mono',ui-monospace,monospace;font-size:7pt;letter-spacing:.16em;text-transform:uppercase;color:var(--pb);margin-bottom:6px}\n.pp .tscroll{overflow:visible}\n.pp table{width:100%;border-collapse:collapse;font-size:9pt}\n.pp th{text-align:left;font-family:'DM Mono',ui-monospace,monospace;font-weight:500;font-size:6.8pt;letter-spacing:.14em;text-transform:uppercase;color:var(--pmut);border-bottom:1.5px solid var(--pa);padding:4px 6px;position:static;background:none}\n.pp td{border-bottom:1px solid var(--pline);padding:5px 6px;vertical-align:top;line-height:1.35}\n.pp tr.blank td{height:26px}\n.pp .pid{font-family:'DM Mono',ui-monospace,monospace;font-size:.8em;color:var(--pa);background:none;padding:0;text-decoration:none;font-weight:500}\n.pp .pfs{display:grid;grid-template-columns:1fr 1fr;gap:9px 18px}\n.pp .pf.wide{grid-column:1 / -1}\n.pp .pf label{display:block;font-family:'DM Mono',ui-monospace,monospace;font-size:6.8pt;letter-spacing:.15em;text-transform:uppercase;color:var(--pmut);margin-bottom:2px}\n.pp .pv{font-size:10.5pt;border-bottom:1px solid var(--pline);padding:1px 0 4px;white-space:pre-wrap;overflow-wrap:anywhere;min-height:21px}\n.pp .pl{display:block;height:24px;border-bottom:1px solid var(--pline)}\n.pp .pck li{display:flex;gap:9px;align-items:flex-start;font-size:10pt;line-height:1.4}\n.pp .pck i{flex:none;width:13px;height:13px;border:1.4px solid var(--pa);border-radius:3px;margin-top:2px;position:relative}\n.pp .pck i.on{background:var(--pa)}\n.pp .pck i.on::after{content:\"\";position:absolute;left:3.5px;top:.5px;width:3px;height:7px;border:solid #fff;border-width:0 1.6px 1.6px 0;transform:rotate(42deg)}\n.pp .pmargin{border:1px dashed var(--pb);border-radius:8px;padding:8px 11px}\n.pp .pmargin b{display:block;font-family:'DM Mono',ui-monospace,monospace;font-weight:500;font-size:7pt;letter-spacing:.16em;text-transform:uppercase;color:var(--pb)}\n.pp .pmargin em{display:block;font-family:'Cormorant Garamond',Georgia,serif;font-size:12.5pt;line-height:1.25;margin:2px 0 2px}\n.pp .pask{font-size:9.5pt;margin:0;color:var(--pmut)}\n.pp .pask b{color:var(--pa)}\n.pp .pyr{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}\n.pp .pyr>div{border:1px solid var(--pline);border-radius:8px;min-height:1.25in;padding:6px 8px;display:flex;flex-direction:column;gap:2px;font-size:8.5pt}\n.pp .pyr b{font-family:'DM Mono',ui-monospace,monospace;font-weight:500;font-size:7.5pt;letter-spacing:.16em;color:var(--pa)}\n.pp .fine{font-size:7.5pt;color:var(--pmut);line-height:1.45;margin:0}\n.pp.opener{background:linear-gradient(180deg,var(--ptint),#fff 58%)}\n@page{size:letter;margin:.5in .6in .55in}\n@media print{\n  .pwrap{padding:0}\n  .pp{width:auto;min-height:0;margin:0;padding:0;box-shadow:none;page-break-after:always;break-after:page;overflow:visible;background:#fff}\n  .pp:last-child{page-break-after:auto;break-after:auto}\n  .pp .ppf{position:static;margin-top:16px}\n  .pp h1.big{margin-top:1in}\n  .pp,.pp *{-webkit-print-color-adjust:exact;print-color-adjust:exact}\n  .pp tr,.pp .kvr,.pp .note,.pp .pf,.pp li{break-inside:avoid}\n}\n.pp .stamp{font-size:6.5pt;color:var(--pmut);font-style:italic;margin-left:3pt}\n.pp .stamp::before{content:\"(\"}.pp .stamp::after{content:\")\"}\n";
 function pLines(n){var s='';for(var i=0;i<n;i++)s+='<span class="pl"></span>';return s;}
 function pField(label,val,area,blank){var v=blank?'':String(val||'');
   return '<div class="pf'+(area?' wide':'')+'"><label>'+esc(label)+'</label>'+(v?'<div class="pv">'+esc(v)+'</div>':pLines(area?3:1))+'</div>';}
@@ -3312,6 +3694,10 @@ function pCell(f,r){var v=r[f[0]];if(f[2]==='check')return v?'Yes':'';if(f[2]===
 function pList(key,blank,rows){var L=LISTS[key],fs=L.f.filter(function(f){return f[2]!=='check'||key==='actions';}).slice(0,6);
   rows=blank?[]:(rows||sorted(key));
   return pTable(fs.map(function(f){return f[1].split(':')[0].replace(/ \(.*\)$/,'');}),rows.map(function(r){return fs.map(function(f){return pCell(f,r);});}),rows.length?2:7);}
+function pOldLog(key,blank){
+  var H={checkins:['Week of','What went well, what was hard, what to bring up'],comms:['Date','With whom','Topic, decision or outcome'],notes:['Kind','Note','Date']}[key]||['Date','Entry'];
+  var rows=blank?[]:logRows(OLDLOG[key]||'Note');
+  return pTable(H,rows.map(function(r){return key==='checkins'?[fmtD(r.date),r.text]:key==='comms'?[fmtD(r.date),r.who,r.text]:[r.kind,r.text,fmtD(r.date)];}),rows.length?2:7);}
 function pChecks(k,items,blank){return '<ul class="pck">'+items.map(function(t,i){var on=!blank&&db.c[k+'.'+i];
   return '<li><i class="'+(on?'on':'')+'"></i><span>'+tx(t)+'</span></li>';}).join('')+'</ul>';}
 var WP={
@@ -3325,7 +3711,7 @@ var WP={
     return [i+' \u00b7 '+p.t,p.when,p.tab,i===me?'We are here'+(db.meta.phaseAt[i]?' since '+fmtD(db.meta.phaseAt[i]):''):(i<me?'Done':'')];}));},
   brokercard:function(o,blank){return pFields([['05.1.sb','My Support Broker'],['05.1.sbph','Phone'],['05.1.sbem','Email']],blank);},
   glossfind:function(){return '';},
-  myterms:function(o,blank){return '<h3 class="bh">My own terms</h3>'+pTable(['Term or note','Date'],blank?[]:db.l.notes.filter(function(n){return n.kind==='New term';}).map(function(n){return [n.text,fmtD(n.date)];}),5);},
+  myterms:function(o,blank){return '<h3 class="bh">My own terms</h3>'+pTable(['Term or note','Date'],blank?[]:db.l.log.filter(function(n){return n.kind==='New term';}).map(function(n){return [n.text,fmtD(n.date)];}),5);},
   creds:function(o,blank){return pTable(['DSP name','Start date','Driver lic.','Insurance','CPR / First Aid'],blank?[]:sorted('staff').map(function(s){return [s.name,fmtD(s.start),fmtD(s.lic),fmtD(s.ins),fmtD(s.cpr)];}),blank?8:2);},
   whocall:function(o,blank){var rows=[['Services, budget, or staff questions','My Support Broker'],['My Person-Centered Plan','My CCS'],['Payroll, timesheets, paperwork','My FMCS provider'],['Something bad happened (incident)','My CCS first; then DDA'],
       ['Changing my FMCS provider','My CCS (30 days\u2019 notice)'],['A different Support Broker',brand()?'My CCS':'Support Broker HQ or my CCS'],['Thinking about leaving self-direction','My CCS'],['Questions about DDA rules','DDA Regional Office'],['Emergency \u2014 staff didn\u2019t show','My backup staff 15.4']];
@@ -3348,11 +3734,13 @@ var WP={
   familystaff:function(o,blank){var a=blank?[]:db.l.staff.filter(function(s){return s.rel;});
     return pTable(['Family DSP name','Relationship','Reporting Form completed on'],a.map(function(s){return [s.name,fv('09.6.'+s.id+'.rel'),fmtD(fv('09.6.'+s.id+'.form'))];}),a.length?1:3);},
   weekcheck:function(){return '';},
-  month:function(o,blank){var mk=todayISO().slice(0,7),r=blank?{}:(db.l.months.filter(function(m){return m.month===mk;})[0]||{}),ex=blank?[]:expiring(90);
-    return pField('Month',blank?'':mName(mk),false,blank)+'<h3 class="bh">1 \u00b7 The budget read</h3>'+'<div class="pfs">'+pField('Planned to use by now','',false,true)+pField('Actually used','',false,true)+pField('What explains the difference',r.explain,true,blank)+'</div>'+
+  month:function(o,blank){var mk=todayISO().slice(0,7),ex=blank?[]:expiring(90),
+      wk=blank?[]:db.l.log.filter(function(c){return c.kind==='Weekly check-in'&&String(c.date).slice(0,7)===mk;}).sort(function(a,b){return a.date<b.date?-1:1;}),
+      raise=blank?'':db.l.log.filter(function(c){return c.bring;}).map(function(c){return c.text;}).join(' \u00b7 ');
+    return pField('Month',blank?'':mName(mk),false,blank)+'<h3 class="bh">1 \u00b7 The budget read</h3>'+'<div class="pfs">'+pField('Planned to use by now','',false,true)+pField('Actually used','',false,true)+pField('What explains the difference',fv('08.3.read.'+mk),true,blank)+'</div>'+
       '<h3 class="bh">2 \u00b7 Credentials expiring in 90 days</h3>'+pTable(['Who','What','Expires'],ex.map(function(e){return [e.who,e.what,fmtD(e.date)];}),ex.length?1:3)+
-      '<h3 class="bh">3 \u00b7 The four weeks \u2014 coverage, gaps, and what happened</h3>'+pTable(['Week','Coverage, gaps / changes, went well / needs attention'],[1,2,3,4].map(function(i){return ['0'+i,r['w'+i]||''];}))+
-      '<div class="pfs">'+pField('To raise at the Support Broker meeting',r.raise,true,blank)+pField('Dates ahead this month',r.dates,true,blank)+'</div>';},
+      '<h3 class="bh">3 \u00b7 The four weeks \u2014 coverage, gaps, and what happened</h3>'+pTable(['Week','Coverage, gaps / changes, went well / needs attention'],[1,2,3,4].map(function(i){return ['0'+i,wk[i-1]?wk[i-1].text:''];}))+
+      '<div class="pfs">'+pField('To raise at the Support Broker meeting',raise,true,blank)+pField('Dates ahead this month','',true,true)+'</div>';},
   schedule:function(o,blank){return pTable(['Day','Who / hours','Notes'],['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'].map(function(d){var k='12.2.'+d.slice(0,3).toLowerCase();
     return [d,blank?'':fv(k+'.w'),blank?'':fv(k+'.n')];}))+pField('Coverage notes & backups',fv('12.2.cov'),true,blank);},
   questions:function(o,blank){return '<h3 class="bh">Questions for my next meeting</h3>'+pTable(['Question','For'],blank?[]:db.l.questions.filter(function(q){return !q.done;}).map(function(q){return [q.text,q.to];}),4);},
@@ -3362,7 +3750,16 @@ var WP={
     '<p class="fine">Checked on '+fmtD(DDA_SRC.date)+' against '+esc(DDA_SRC.t)+'.</p>';},
   goods:function(o,blank){return pList('goods',blank)+'<p class="fine">Per plan year: up to '+money(GOODS_LIM[GOODS_KINDS[0]])+' for other goods and services and up to '+money(GOODS_LIM[GOODS_KINDS[1]])+' for staff recruitment and advertising (DDA Self-Directed Services Manual, revised May 11, 2026).</p>';},
   paynext:function(o,blank){return pFields([['10.1.pay','Pay dates']],blank);},
-  packet:function(){return '';},glossall:function(){return '';}
+  packet:function(){return '';},glossall:function(){return '';},
+  waitsum:function(){return '';},fmscheck:function(){return '';},
+  mylog:function(o,blank){var rows=blank?[]:sorted('log');return pTable(['Date','Kind','With whom','What happened, or what was said'],rows.map(function(r){return [fmtD(r.date),r.kind,r.who,r.text];}),rows.length?2:8);},
+  hoursmode:function(o,blank){return pList('hours',blank);},
+  increport:function(){return '<h3 class="bh">First, in this order</h3><ol class="bul">'+incSteps().map(function(x){return '<li><b>'+esc(x[0])+'</b> '+esc(x[1])+(x[2]?' <b>'+esc((x[3]?x[3]+' ':'')+x[2])+'</b>':'')+'</li>';}).join('')+'</ol>'+
+    pTable(['DDA Regional Office','Toll-free','Counties'],DDA_RO)+'<p class="fine">Checked on '+fmtD(RULES.checked)+' against '+INC_SRC+'.</p>';},
+  mypage:function(o,blank){var help=blank?[]:myHelpers();
+    return pFields([['04.1.goes','I go by'],['04.3.love','What I love','area'],['04.3.hope','My hopes','area']],blank)+'<h3 class="bh">What I want</h3>'+pTable(['My goals'],blank?[]:db.l.goals.map(function(g){return [g.text];}),db.l.goals.length&&!blank?1:4)+
+      '<h3 class="bh">My week</h3>'+pTable(['Day','What I do','Who is with me'],MYDAYS.map(function(d){var a=d.slice(0,3).toLowerCase();return [d,blank?'':fv('04.4.'+a),blank?'':fv('12.2.'+a+'.w')];}))+
+      '<h3 class="bh">Who helps me</h3>'+pTable(['Name','How they help'],help,help.length?1:4);}
 };
 function pBlk(b,blank){
   var k=b[0];
@@ -3371,7 +3768,7 @@ function pBlk(b,blank){
   if(k==='qb')return '<h3 class="bh">'+esc(b[1])+'</h3><ul class="bul">'+b[2].map(function(q){return '<li>'+esc(q)+'</li>';}).join('')+'</ul>';
   if(k==='f')return pFields(b[1],blank);
   if(k==='cl')return pChecks(b[1],b[2],blank);
-  if(k==='list')return (b[2]&&b[2].title?'':'')+pList(b[1],blank);
+  if(k==='list')return LISTS[b[1]]?pList(b[1],blank):pOldLog(b[1],blank);
   if(k==='w')return WP[b[1]]?WP[b[1]](b[2]||{},blank):'';
   return blk(b,null);}
 function pFoot(id){var b=brand();return '<footer class="ppf"><span>'+esc(b?b.n+([b.ph,b.em].filter(Boolean).length?' \u00b7 '+[b.ph,b.em].filter(Boolean).join(' \u00b7 '):''):MAKER)+'</span><span>In the Driver\u2019s Seat'+(id?' \u00b7 '+id:'')+'</span></footer>';}
@@ -3379,7 +3776,7 @@ function pPage(id,blank){var pg=PG[id],t=pg.tab;
   return '<section class="pp"><header class="pph"><span>In the Driver\u2019s Seat</span><span>'+esc((t.ph?'Phase '+t.ph+' \u00b7 ':'')+t.t)+'</span><b>'+id+'</b></header>'+
     '<h1>'+esc(pg.t)+'</h1>'+(pg.s?'<p class="pps">'+esc(pg.s)+'</p>':'')+
     ((pg.bring||pg.share||pg.tag)?'<div class="ppm">'+(pg.bring?'<span>\u25CF Bring to Support Broker meeting</span>':'')+(pg.share===1?'<span>\u25CF Share with every DSP</span>':'')+(pg.share===2?'<span>\u25CF Bring to every medical visit</span>':'')+(pg.tag?'<span>'+esc(pg.tag)+'</span>':'')+'</div>':'')+
-    '<div class="ppb">'+pg.b.map(function(b){return pBlk(b,blank);}).join('')+'</div>'+pFoot(id)+'</section>';}
+    '<div class="ppb">'+(id==='11.4'?WP.increport():'')+pg.b.map(function(b){return pBlk(b,blank);}).join('')+'</div>'+pFoot(id)+'</section>';}
 function pOpener(n){var t=TABS_BY[n];
   return '<section class="pp opener"><header class="pph"><span>In the Driver\u2019s Seat</span><span>'+esc(t.part?PARTS[t.part].n+' \u00b7 '+PARTS[t.part].t:'Front matter')+'</span><b>Tab '+n+'</b></header>'+
     (t.ph?'<div class="ppm"><span>Phase '+t.ph+' \u00b7 '+esc(PHASES[t.ph].when)+'</span></div>':'')+'<h1 class="big">'+esc(t.t)+'</h1><p class="pps">'+esc(t.intro||'')+'</p>'+
@@ -3430,7 +3827,7 @@ function brandPrintCSS(){var p=brandPair();return p?'.pwrap{--bpa:'+p.a+';--bpb:
 /* ---------------------------------------------------------------------
    Calendar reminders: a file any calendar app can open.
    --------------------------------------------------------------------- */
-var ICSK=[['plan','Plan renewal: the Annual Plan Date and its 90, 60 and 30 day checkpoints'],['cred','Staff credentials that expire'],['meet','Support Broker meetings'],['appt','Appointments'],['pay','Payroll cutoffs and pay days, for the next four months'],['act','Action items with a due date'],['date','Other dates I added']];
+var ICSK=[['wait','Days to check back on requests I am waiting on'],['plan','Plan renewal: the Annual Plan Date and its 90, 60 and 30 day checkpoints'],['cred','Staff credentials that expire'],['meet','Support Broker meetings'],['appt','Appointments'],['pay','Payroll cutoffs and pay days, for the next four months'],['act','Action items with a due date'],['date','Other dates I added']];
 function icsEsc(s){return String(s||'').replace(/\\/g,'\\\\').replace(/;/g,'\\;').replace(/,/g,'\\,').replace(/\r?\n/g,'\\n');}
 function icsBuild(kinds){
   var t=todayISO(),ev=upcoming(addDays(t,-1),addDays(t,400)).filter(function(x){return kinds[x.k];}),now=new Date();
@@ -3489,8 +3886,8 @@ document.addEventListener('change',function(e){var t=e.target;if(!t||!t.id)retur
 /* ---------------------------------------------------------------------
    Settings
    --------------------------------------------------------------------- */
-ACT.backup=function(){db.meta.backupAt=Date.now();save();
-  saveFile('in-the-drivers-seat-backup-'+todayISO()+'.json',JSON.stringify({app:'in-the-drivers-seat',v:1,saved:new Date().toISOString(),data:db}),'application/json');repaint();};
+ACT.backup=function(){db.meta.backupAt=Date.now();db.meta.nag=0;save();if(SH===null&&$('sheet').classList.contains('open'))closeSheet();
+  saveFile('in-the-drivers-seat-backup-'+todayISO()+'.json',backupText(),'application/json');repaint();};
 ACT.pick=function(el){var e=$(el.getAttribute('data-x'));if(e)e.click();};
 ACT.erase=function(){ask({title:'Erase everything on this device?',body:'<p>Every entry in this companion is removed from this browser: your person, team, budget, logs and notes. Save a backup file first if you may want them again. There is no undo.</p>',ok:'Erase everything',danger:true,
   onOk:function(){var b=db.meta.brand,l=db.meta.look,th=db.meta.theme;db=blank();db.meta.brand=b;db.meta.look=l;db.meta.theme=th;normalize();save();BK.st=[];go('home');toast('Erased. This companion is empty again.');}});};
@@ -3498,7 +3895,9 @@ ACT.sample=function(){if(hasData())return toast('Sample data only loads into an 
 function vSetup(){
   var b=brand(),h=hd('This companion','Settings','How it looks, who your Support Broker is, and how to keep your entries safe.');
   h+='<div class="grid g2 setg"><div class="card"><div class="cardhd"><h3>Appearance</h3></div><div class="cardbd"><div class="segs" role="group" aria-label="Color theme">'+
-    [['auto','Match my device'],['light','Light'],['dark','Dark']].map(function(t){var on=db.meta.theme===t[0];return '<button type="button" class="'+(on?'on':'')+'" aria-pressed="'+on+'" data-a="theme2" data-x="'+t[0]+'">'+t[1]+'</button>';}).join('')+'</div></div></div>';
+    [['auto','Match my device'],['light','Light'],['dark','Dark']].map(function(t){var on=db.meta.theme===t[0];return '<button type="button" class="'+(on?'on':'')+'" aria-pressed="'+on+'" data-a="theme2" data-x="'+t[0]+'">'+t[1]+'</button>';}).join('')+'</div>'+
+    '<div class="mono-eb" style="margin:18px 0 8px">Text size</div><div class="segs" role="group" aria-label="Text size">'+[[0,'Standard'],[1,'Larger']].map(function(x){var on=!!db.meta.big===!!x[0];
+      return '<button type="button" class="'+(on?'on':'')+'" aria-pressed="'+on+'" data-a="'+(on?'noop':'big')+'">'+x[1]+'</button>';}).join('')+'</div></div></div>';
   h+='<div class="card"><div class="cardhd"><h3>My Support Broker</h3>'+(b?'<span class="pill ok">'+esc(b.n)+'</span>':'')+'</div><div class="cardbd">'+
     (b?'<dl class="dl">'+[['Practice',b.n],['Support Broker',b.by],['Phone',b.ph],['Email',b.em],['Website',b.web]].filter(function(r){return r[1];}).map(function(r){return '<dt>'+r[0]+'</dt><dd>'+esc(r[1])+'</dd>';}).join('')+'</dl><div class="row" style="margin-top:14px">'+btn('Remove this branding','brandoff',null,'sm')+'</div>':
      '<p class="mutedp" style="margin-bottom:12px">If your Support Broker gave you a code or a branding file, add it here. Their name and contact details then show on your pages and printouts.</p>'+
@@ -3507,14 +3906,18 @@ function vSetup(){
     '<input type="file" id="bfile" accept=".json,application/json" hidden></div></div>';
   h+='<div class="card"><div class="cardhd"><h3>Keep it safe</h3><span class="sub">'+(db.meta.backupAt?'Last backup '+fmtD(isoOf(new Date(db.meta.backupAt))):'No backup yet')+'</span></div><div class="cardbd">'+
     '<p class="mutedp" style="margin-bottom:12px">Everything you type stays on this device, in this browser. It is not sent to Support Broker HQ, your Support Broker, or anyone else. Clearing the browser or losing the device loses it, so save a backup file once a month and keep it somewhere private.</p>'+
-    '<div class="row">'+btn('Save a backup file','backup',null,'pri sm','down')+btn('Restore from a backup','pick','rfile','sm','up')+'</div><input type="file" id="rfile" accept=".json,application/json" hidden></div></div>';
+    '<div class="row">'+btn('Save a backup file','backup',null,'pri sm','down')+btn('Restore from a backup','pick','rfile','sm','up')+btn('Use it on another device','move',null,'sm','send')+'</div><input type="file" id="rfile" accept=".json,.txt,application/json,text/plain" hidden></div></div>';
+  var hid=TRK.length-trkList().length;
+  h+='<div class="card"><div class="cardhd"><h3>What I keep up</h3></div><div class="cardbd"><p class="mutedp" style="margin-bottom:12px">Pages for later phases stay tucked away until you reach them'+(hid?' ('+hid+' right now)':'')+'. Hours are checked once a month from your FMCS statement unless you want your own daily log.</p>'+
+    '<div class="row">'+btn(db.meta.allTrack?'Show only what I need now':'Show every page','alltrk',null,'sm')+btn(db.meta.daily?'Stop the daily hours log':'Keep a daily hours log','daily',db.meta.daily?'0':'1','sm')+'</div></div></div>';
   h+='<div class="card"><div class="cardhd"><h3>Print & calendar</h3></div><div class="cardbd"><p class="mutedp" style="margin-bottom:12px">Every page prints in the planner\u2019s layout, filled in or blank. Reminders save as one calendar file.</p><div class="row">'+
     btn('Print the whole book','print','book','sm','print')+btn('Print the new-staff packet','print','packet','sm','print')+btn('Add dates to my calendar','ics',null,'sm','cal')+'</div></div></div>';
   h+='<div class="card"><div class="cardhd"><h3>Start over</h3></div><div class="cardbd"><p class="mutedp" style="margin-bottom:12px">'+(db.meta.sample?'You are looking at a sample family. Erase it to start your own.':'See how the pages fill in with a made-up family, or clear this device.')+'</p><div class="row">'+
     btn('Go through first-time setup','setupagain',null,'sm','star')+(hasData()?'':btn('Load a sample family','sample',null,'sm'))+btn(db.meta.sample?'Clear the sample':'Erase everything on this device','erase',null,'sm dgr','trash')+'</div></div></div>';
-  h+='<div class="card"><div class="cardhd"><h3>About</h3><span class="sub">Family companion '+BUILD+'</span></div><div class="cardbd"><p class="mutedp">In the Driver\u2019s Seat is free for participants and families. It follows the planner of the same name, page for page: an independent family companion for Maryland self-directed services, built by a certified DDA Support Broker.'+(b?' Brought to you by '+esc(b.n)+'.':'')+'</p><p class="fine" style="margin-top:12px">'+esc(DISCLAIMER)+'</p></div></div></div>';
+  h+='<div class="card"><div class="cardhd"><h3>About</h3><span class="sub">Family companion '+BUILD+'</span></div><div class="cardbd"><p class="mutedp">In the Driver\u2019s Seat is free for participants and families. It follows the planner of the same name, page for page: an independent family companion for Maryland self-directed services, built by a certified DDA Support Broker.'+(b?' Brought to you by '+esc(b.n)+'.':'')+'</p><p class="fine" style="margin-top:12px">'+esc(rulesLine())+'</p><p class="fine" style="margin-top:8px">'+esc(DISCLAIMER)+'</p></div></div></div>';
   return h;}
 ACT.theme2=function(el){db.meta.theme=el.getAttribute('data-x');save();applyTheme();repaint();};
+ACT.noop=function(){};
 
 /* ---------- a made-up family, to see the pages filled in ---------- */
 function sampleLoad(){
@@ -3536,18 +3939,22 @@ function sampleLoad(){
   L.staff=[{id:id(),name:'Alex Sample',role:'Personal Supports',phone:'555-0110',rel:true,backup:false,start:addDays(t,-200),cpr:addDays(t,21),lic:addDays(t,400),ins:addDays(t,150),notes:''},
     {id:id(),name:'Riley Sample',role:'Community Development Services',phone:'555-0111',rel:false,backup:false,start:addDays(t,-90),cpr:addDays(t,300),lic:addDays(t,700),ins:addDays(t,80),notes:''},
     {id:id(),name:'Casey Sample',role:'Respite Care Services',phone:'555-0112',rel:false,backup:true,start:addDays(t,-40),cpr:addDays(t,-5),lic:'',ins:'',notes:''}];
-  for(var d=1;d<=24;d++){var day=addDays(t,-d),wd=dOf(day).getDay();if(wd===0)continue;
-    L.hours.push({id:id(),date:day,staff:'Alex Sample',svc:'Personal Supports',start:'08:00',end:wd===6?'12:00':'15:00',hours:wd===6?'4':'7',whole:false,ok:d>3,note:''});
-    if(wd===2||wd===4)L.hours.push({id:id(),date:day,staff:'Riley Sample',svc:'Community Development Services',start:'15:30',end:'18:00',hours:'2.5',whole:false,ok:d>3,note:''});}
-  var first=addDays(t,-24).slice(0,7);for(var mo=1;mo<=9;mo++){var mm=addMonths(first+'-01',-mo);if(mm<addMonths(a,-12))break;
+  var first=t.slice(0,7),per=Math.round(budgetTotal()/12)||2300;
+  for(var mo=1;mo<=9;mo++){var mm=addMonths(first+'-01',-mo);if(mm<addMonths(a,-12))break;
     L.hours.push({id:id(),date:mm,staff:'',svc:'Personal Supports',start:'',end:'',hours:'79',whole:true,ok:true,note:'From the FMCS statement'},
       {id:id(),date:mm,staff:'',svc:'Community Development Services',start:'',end:'',hours:'19',whole:true,ok:true,note:''},
-      {id:id(),date:mm,staff:'',svc:'Respite Care Services',start:'',end:'',hours:'11',whole:true,ok:true,note:''});}
+      {id:id(),date:mm,staff:'',svc:'Respite Care Services',start:'',end:'',hours:'11',whole:true,ok:true,note:''});
+    if(mo>1)L.spend.push({id:id(),month:mm.slice(0,7),bud:String(per),spent:String(per-60-mo*7),notes:''});}
   L.appts=[{id:id(),date:addDays(t,6),time:'10:30',who:'Sample dental office',why:'Cleaning',notes:''}];
   L.preps=[{id:id(),date:addDays(t,3),time:'14:00',well:'Mornings are smoother with the picture schedule.',not:'Two late timesheet approvals.',q:'Can unused Respite hours move to Personal Supports?',comp:''}];
   L.questions=[{id:id(),text:'How is our authorized budget tracking \u2014 over, under, on track?',to:'Support Broker',done:false,date:t},{id:id(),text:'Which of my sub-allocations has flexibility, and which doesn\u2019t?',to:'Support Broker',done:false,date:t}];
   L.actions=[{id:id(),text:'Renew Alex\u2019s CPR / First Aid',owner:'Alex',due:addDays(t,14),done:false},{id:id(),text:'Send the budget sheet to the CCS',owner:'Me',due:addDays(t,-2),done:false}];
-  L.checkins=[{id:id(),week:weekStart(addDays(t,-7)),hours:'41',well:'Two swim days.',hard:'A call-out on Thursday.',bring:'Backup coverage for Thursdays.'}];
+  L.log=[{id:id(),date:weekStart(addDays(t,-7)),kind:'Weekly check-in',who:'',text:'Went well: two swim days. Needs attention: a call-out on Thursday. To bring up: backup coverage for Thursdays.',bring:true},
+    {id:id(),date:addDays(t,-9),kind:'Conversation',who:'Sample Coordinator',text:'Plan review \u2014 she will send the meeting date by email.',bring:false},
+    {id:id(),date:addDays(t,-15),kind:'New term',who:'',text:'Auto-extend: what happens when a plan is not renewed by its date.',bring:false}];
+  L.waiting=[{id:id(),what:'Budget change: move unused Respite hours',to:'CCS',who:'Sample Coordinator',sent:addDays(t,-9),follow:addDays(t,-2),done:false,note:''},
+    {id:id(),what:'Background check result for a weekend DSP',to:'FMCS',who:'',sent:addDays(t,-3),follow:addDays(t,4),done:false,note:''}];
+  db.meta.daily=false;
   L.miles=[{id:id(),date:addDays(t,-4),dest:'Rec center pool',goal:'Swim twice a week',miles:'9',who:'Jo and Riley',t1:true,t2:true,t3:true}];
   L.dates=[{id:id(),date:addDays(t,40),label:'Team training day'}];}
 
@@ -3569,7 +3976,8 @@ function start(d){
     LISTS[d.sh.key].f.forEach(function(f){var e=$(rid(f[0]));if(!e||!(f[0] in d.sh.v))return;if(f[2]==='check')e.checked=!!d.sh.v[f[0]];else e.value=d.sh.v[f[0]];});}catch(e){}}
   if(d.y)window.scrollTo(0,d.y);
   if(/^#b\./.test(location.hash)){var b=brandParse(location.hash);try{history.replaceState(null,'','#home');}catch(e){}
-    if(b&&!(db.meta.brand&&db.meta.brand.n===b.n))brandOffer(b);}}
+    if(b&&!(db.meta.brand&&db.meta.brand.n===b.n))brandOffer(b);}
+  if(!d.sh)setTimeout(bkAsk,900);}
 window.addEventListener('hashchange',function(){var r=routeOf(location.hash);if(r&&r!==route)go(r);});
 window.addEventListener('pagehide',function(){if(saveTimer)save();});
 document.addEventListener('visibilitychange',function(){if(document.hidden&&saveTimer)save();});
